@@ -136,12 +136,51 @@
   }
   const grants = document.getElementById('grants');
   if (grants && funding.grants.length) {
-    // 概览只取记录开头的日期与第一个链接（项目名称），完整描述在详情中。
+    // Extract date, sponsor/program, title, and amount from each grant
     const items = funding.grants.slice(0, 3).map(html => {
       const holder = document.createElement('div'); holder.innerHTML = html;
-      const date = holder.textContent.trim().match(/^\([^)]*\)/)?.[0] || '';
-      const link = holder.querySelector('a');
-      return `<li><span class="overview-date">${esc(date)}</span> ${link ? link.outerHTML : ''}</li>`;
+      const text = holder.textContent.trim();
+      
+      // Extract date
+      const date = text.match(/^\([^)]*\)/)?.[0] || '';
+      
+      // Extract amount
+      const amountMatch = text.match(/\$[\d,]+(?:,\d{3})*(?:\s*\([^)]*\))?/);
+      const amount = amountMatch ? amountMatch[0] : '';
+      
+      // Get text after date, extract sponsor and title
+      const afterDate = text.substring(date.length).trim();
+      const firstLink = holder.querySelector('a');
+      let sponsor = '';
+      let title = '';
+      
+      if (firstLink && afterDate.startsWith('<') || html.trim().substring(date.length).trim().startsWith('<')) {
+        // Grant starts with a link (old format: linked program name)
+        sponsor = firstLink ? firstLink.textContent : '';
+        // Title is text after the link, before the amount
+        const afterLink = text.substring(text.indexOf(sponsor) + sponsor.length);
+        const colonIdx = afterLink.indexOf(':');
+        if (colonIdx >= 0) {
+          const afterColon = afterLink.substring(colonIdx + 1).trim();
+          title = amountMatch ? afterColon.substring(0, afterColon.indexOf(amount)).replace(/,\s*$/, '').trim() : afterColon;
+        }
+      } else {
+        // New format: text then links (Sponsor: Title, $amount, PI, <a>Name</a>)
+        const colonIdx = afterDate.indexOf(':');
+        if (colonIdx >= 0) {
+          sponsor = afterDate.substring(0, colonIdx).trim();
+          const afterColon = afterDate.substring(colonIdx + 1).trim();
+          title = amountMatch ? afterColon.substring(0, afterColon.indexOf(amount)).replace(/,\s*$/, '').trim() : afterColon;
+        } else {
+          // No colon, treat first part as title
+          title = amountMatch ? afterDate.substring(0, afterDate.indexOf(amount)).replace(/,\s*$/, '').trim() : afterDate;
+        }
+      }
+      
+      // Truncate title if too long
+      if (title.length > 100) title = title.substring(0, 97) + '...';
+      
+      return `<li><span class="overview-date">${esc(date)}</span> <strong>${esc(sponsor || 'Grant')}</strong>${title ? `: ${esc(title)}` : ''}${amount ? `, ${esc(amount)}` : ''}</li>`;
     }).join('');
     const more = funding.grants.length - 3;
     grants.insertAdjacentHTML('beforeend', `<ul class="overview-list">${items}</ul>${more > 0 ? `<p class="muted">+ ${more} more award records</p>` : ''}`);
