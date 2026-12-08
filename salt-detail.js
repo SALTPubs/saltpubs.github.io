@@ -199,8 +199,8 @@
       // Truncate title if too long
       if (title.length > 100) title = title.substring(0, 97) + '...';
       
-      // Format: "date SPONSOR: title, $amount" or "date SPONSOR, $amount" (no trailing comma)
-      return `<li><span class="overview-date">${esc(date)}</span> <strong>${esc(sponsor || 'Grant')}</strong>${title ? `: ${esc(title)}` : ''}${amount ? `, ${esc(amount)}` : ''}</li>`;
+      // Format: "date SPONSOR: title" (no amount on homepage overview)
+      return `<li><span class="overview-date">${esc(date)}</span> <strong>${esc(sponsor || 'Grant')}</strong>${title ? `: ${esc(title)}` : ''}</li>`;
     }).join('');
     const more = funding.grants.length - 12;
     grants.insertAdjacentHTML('beforeend', `<ul class="overview-list">${items}</ul>${more > 0 ? `<p class="muted">+ ${more} more award records</p>` : ''}`);
