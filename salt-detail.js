@@ -145,43 +145,61 @@
       // Extract date
       const date = text.match(/^\([^)]*\)/)?.[0] || '';
       
-      // Extract first amount only
-      const amountMatch = text.match(/\$[\d,]+(?:,\d{3})*(?:\s*\([^)]*\))?/);
+      // Extract first amount only - match up to but not including trailing comma
+      const amountMatch = text.match(/\$[\d,]+(?:\s*\([^)]*\))?/);
       const amount = amountMatch ? amountMatch[0] : '';
       
-      // Get text between date and amount
+      // Get text between date and amount, stopping before ", $amount" or ", PI"
       const afterDate = text.substring(date.length).trim();
-      const beforeAmount = amount ? afterDate.substring(0, afterDate.indexOf(amount)).trim() : afterDate;
+      let beforeAmount = afterDate;
+      if (amount) {
+        const amountIdx = afterDate.indexOf(amount);
+        if (amountIdx > 0) {
+          // Take text up to amount, strip trailing comma/comma-space
+          beforeAmount = afterDate.substring(0, amountIdx).replace(/,\s*$/, '').trim();
+        }
+      } else {
+        // No amount found, stop at ", PI" if present
+        const piIdx = afterDate.indexOf(', PI');
+        if (piIdx > 0) {
+          beforeAmount = afterDate.substring(0, piIdx).trim();
+        }
+      }
       
       const firstLink = holder.querySelector('a');
       let sponsor = '';
       let title = '';
       
       if (firstLink && (afterDate.startsWith('<') || html.trim().substring(date.length).trim().startsWith('<'))) {
-        // Old format: starts with linked program name
-        sponsor = firstLink.textContent;
-        const afterLinkText = text.substring(text.indexOf(sponsor) + sponsor.length).trim();
-        const colonIdx = afterLinkText.indexOf(':');
-        if (colonIdx >= 0) {
-          // There's a title after the link
-          title = amount ? afterLinkText.substring(colonIdx + 1, afterLinkText.indexOf(amount)).replace(/,\s*$/, '').trim() 
-                        : afterLinkText.substring(colonIdx + 1).trim();
+        // Old format: starts with linked program name (e.g. <a>NSF AI Institute...</a>, $amount, PI, ...)
+        sponsor = firstLink.textContent.trim();
+        // Check if there's a colon IMMEDIATELY after the link (before amount)
+        const afterLinkHtml = html.substring(html.indexOf('</a>') + 4).trim();
+        const colonBeforeAmount = afterLinkHtml.startsWith(':');
+        
+        if (colonBeforeAmount) {
+          // There's a title after the colon
+          const afterLinkText = beforeAmount.substring(beforeAmount.indexOf(sponsor) + sponsor.length).trim();
+          if (afterLinkText.startsWith(':')) {
+            title = afterLinkText.substring(1).trim();
+          }
         }
-        // If no colon, the link is the full title, leave title empty
+        // If no immediate colon, the linked text is the full title - leave title empty to avoid duplication
       } else {
-        // New format: text then links
+        // New format: plain text, possibly with links later (e.g. "Program: Title, $amount, PI, Name")
         const colonIdx = beforeAmount.indexOf(':');
         if (colonIdx >= 0) {
           sponsor = beforeAmount.substring(0, colonIdx).trim();
-          title = beforeAmount.substring(colonIdx + 1).replace(/,\s*$/, '').trim();
+          title = beforeAmount.substring(colonIdx + 1).trim();
         } else {
-          title = beforeAmount.replace(/,\s*$/, '').trim();
+          title = beforeAmount.trim();
         }
       }
       
       // Truncate title if too long
       if (title.length > 100) title = title.substring(0, 97) + '...';
       
+      // Format: "date SPONSOR: title, $amount" or "date SPONSOR, $amount" (no trailing comma)
       return `<li><span class="overview-date">${esc(date)}</span> <strong>${esc(sponsor || 'Grant')}</strong>${title ? `: ${esc(title)}` : ''}${amount ? `, ${esc(amount)}` : ''}</li>`;
     }).join('');
     const more = funding.grants.length - 12;
