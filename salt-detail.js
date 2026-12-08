@@ -137,43 +137,45 @@
   const grants = document.getElementById('grants');
   if (grants && funding.grants.length) {
     // Extract date, sponsor/program, title, and amount from each grant
-    const items = funding.grants.slice(0, 3).map(html => {
+    // Show first 12 grants to include major awards (NSF AI Institute $2.5M, IMLS Early Career $399K)
+    const items = funding.grants.slice(0, 12).map(html => {
       const holder = document.createElement('div'); holder.innerHTML = html;
       const text = holder.textContent.trim();
       
       // Extract date
       const date = text.match(/^\([^)]*\)/)?.[0] || '';
       
-      // Extract amount
+      // Extract first amount only
       const amountMatch = text.match(/\$[\d,]+(?:,\d{3})*(?:\s*\([^)]*\))?/);
       const amount = amountMatch ? amountMatch[0] : '';
       
-      // Get text after date, extract sponsor and title
+      // Get text between date and amount
       const afterDate = text.substring(date.length).trim();
+      const beforeAmount = amount ? afterDate.substring(0, afterDate.indexOf(amount)).trim() : afterDate;
+      
       const firstLink = holder.querySelector('a');
       let sponsor = '';
       let title = '';
       
-      if (firstLink && afterDate.startsWith('<') || html.trim().substring(date.length).trim().startsWith('<')) {
-        // Grant starts with a link (old format: linked program name)
-        sponsor = firstLink ? firstLink.textContent : '';
-        // Title is text after the link, before the amount
-        const afterLink = text.substring(text.indexOf(sponsor) + sponsor.length);
-        const colonIdx = afterLink.indexOf(':');
+      if (firstLink && (afterDate.startsWith('<') || html.trim().substring(date.length).trim().startsWith('<'))) {
+        // Old format: starts with linked program name
+        sponsor = firstLink.textContent;
+        const afterLinkText = text.substring(text.indexOf(sponsor) + sponsor.length).trim();
+        const colonIdx = afterLinkText.indexOf(':');
         if (colonIdx >= 0) {
-          const afterColon = afterLink.substring(colonIdx + 1).trim();
-          title = amountMatch ? afterColon.substring(0, afterColon.indexOf(amount)).replace(/,\s*$/, '').trim() : afterColon;
+          // There's a title after the link
+          title = amount ? afterLinkText.substring(colonIdx + 1, afterLinkText.indexOf(amount)).replace(/,\s*$/, '').trim() 
+                        : afterLinkText.substring(colonIdx + 1).trim();
         }
+        // If no colon, the link is the full title, leave title empty
       } else {
-        // New format: text then links (Sponsor: Title, $amount, PI, <a>Name</a>)
-        const colonIdx = afterDate.indexOf(':');
+        // New format: text then links
+        const colonIdx = beforeAmount.indexOf(':');
         if (colonIdx >= 0) {
-          sponsor = afterDate.substring(0, colonIdx).trim();
-          const afterColon = afterDate.substring(colonIdx + 1).trim();
-          title = amountMatch ? afterColon.substring(0, afterColon.indexOf(amount)).replace(/,\s*$/, '').trim() : afterColon;
+          sponsor = beforeAmount.substring(0, colonIdx).trim();
+          title = beforeAmount.substring(colonIdx + 1).replace(/,\s*$/, '').trim();
         } else {
-          // No colon, treat first part as title
-          title = amountMatch ? afterDate.substring(0, afterDate.indexOf(amount)).replace(/,\s*$/, '').trim() : afterDate;
+          title = beforeAmount.replace(/,\s*$/, '').trim();
         }
       }
       
@@ -182,7 +184,7 @@
       
       return `<li><span class="overview-date">${esc(date)}</span> <strong>${esc(sponsor || 'Grant')}</strong>${title ? `: ${esc(title)}` : ''}${amount ? `, ${esc(amount)}` : ''}</li>`;
     }).join('');
-    const more = funding.grants.length - 3;
+    const more = funding.grants.length - 12;
     grants.insertAdjacentHTML('beforeend', `<ul class="overview-list">${items}</ul>${more > 0 ? `<p class="muted">+ ${more} more award records</p>` : ''}`);
   }
   const sponsors = document.getElementById('sponsors');
