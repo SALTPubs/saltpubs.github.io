@@ -145,8 +145,8 @@
       // Extract date
       const date = text.match(/^\([^)]*\)/)?.[0] || '';
       
-      // Extract first amount only - match up to but not including trailing comma
-      const amountMatch = text.match(/\$[\d,]+(?:\s*\([^)]*\))?/);
+      // Extract first amount only - must end with digit, not comma
+      const amountMatch = text.match(/\$\d{1,3}(?:,\d{3})*(?:\s*\([^)]*\))?/);
       const amount = amountMatch ? amountMatch[0] : '';
       
       // Get text between date and amount, stopping before ", $amount" or ", PI"
