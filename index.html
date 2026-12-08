@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#020e17">
+  <title>SALT Lab — Social and Artificial Intelligence Technologies</title>
+  <meta name="description" content="The Social and Artificial Intelligence Technologies (SALT) Lab at the University of Illinois Urbana-Champaign.">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon/salt-crystal-32.png"><link rel="icon" type="image/png" sizes="192x192" href="images/favicon/salt-crystal-192.png"><link rel="apple-touch-icon" href="images/favicon/salt-crystal-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@200;300;400&family=Inter+Tight:wght@300;400&family=JetBrains+Mono:wght@400&display=swap"><link rel="stylesheet" href="salt-home.css?v=35">
+  <link rel="stylesheet" href="salt-main.css?v=19"><link rel="stylesheet" href="salt-redesign.css?v=25"><script src="salt-main.js?v=17" defer></script><script src="salt-home.js?v=17" defer></script><script src="json/people.js?v=22" defer></script><script src="json/research.js?v=34" defer></script><script src="json/funding.js?v=23" defer></script><script src="salt-people.js?v=18" defer></script><script src="salt-detail.js?v=19" defer></script><script src="salt-people-graph.js?v=21" defer></script><script src="salt-nav.js?v=17" defer></script>
+</head>
+<body class="ocean-atlas salt-main site-home">
+  <a class="atlas-skip" href="#atlas-main">Skip to content</a>
+  <main><div class="atlas-page">
+    <div class="atlas-environment" aria-hidden="true"></div>
+    <div class="hero-light" aria-hidden="true"><div class="hero-caustics"></div><div class="hero-beams"></div></div>
+    <canvas class="atlas-water-details" id="atlas-water-details" aria-hidden="true"></canvas>
+    <!-- 独立 SVG 装饰图层；曲线为视觉图谱，不代表真实海底地形。 -->
+    <svg class="atlas-contours" viewBox="0 0 1586 992" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <g id="atlas-contour-lines" fill="none" stroke="currentColor" stroke-width=".65"></g>
+      <!-- 数值留空，待确认地理含义后补入。 -->
+      <g class="atlas-direction-labels" fill="currentColor"><text x="138" y="460">N</text><text x="93" y="844">E</text></g>
+    </svg>
+    <!-- 水母由 salt-home.js 中 MOTION.showJellyfish 控制；默认隐藏，lazy 使隐藏时不下载图片。 -->
+    <div class="atlas-jellyfish" aria-hidden="true" hidden><img src="images/ocean-atlas/jellyfish.png" width="1024" height="1536" alt="" loading="lazy"><span class="jelly-rim-light"></span></div>
+    <header class="atlas-header" id="header"></header>
+    <div id="atlas-main">
+      <section class="atlas-intro" aria-labelledby="atlas-title">
+        <h1 id="atlas-title"><img class="atlas-title-mark" src="images/ocean-atlas/salt-crystal-logo.svg" width="72" height="72" alt="">SALT Lab</h1>
+        <p class="atlas-subtitle">Social and Artificial Intelligence Technologies Research Lab</p>
+        <!-- 简介取自旧站 index.html 的 About 原文。 -->
+        <p class="atlas-description">We are HCI researchers who design and build AI systems that empower people.</p>
+      </section>
+      <section class="atlas-research" id="research" aria-label="Research">
+        <div class="atlas-cards">
+          <a class="atlas-card" href="research.html#humanai" data-view="research/human-ai" aria-labelledby="atlas-human-title" aria-describedby="atlas-human-caption">
+            <img class="atlas-cover" src="images/ocean-atlas/theme-human-ai.png" width="1122" height="1402" alt="" fetchpriority="high">
+            <video class="atlas-card-video" muted loop playsinline preload="none" poster="images/ocean-atlas/theme-human-ai.png" data-src="images/ocean-atlas/videos/web/human-ai-motion.mp4" aria-hidden="true"></video>
+            <div class="atlas-card-caption">
+              <h3 id="atlas-human-title">Human-AI Interaction <span aria-hidden="true">→</span></h3>
+              <p id="atlas-human-caption">Human Agency · Productive Friction · AI Agents</p>
+            </div>
+          </a>
+          <a class="atlas-card" href="research.html#privacy" data-view="research/privacy" aria-labelledby="atlas-privacy-title" aria-describedby="atlas-privacy-caption">
+            <img class="atlas-cover" src="images/ocean-atlas/theme-privacy.png" width="1122" height="1402" alt="">
+            <video class="atlas-card-video" muted loop playsinline preload="none" poster="images/ocean-atlas/theme-privacy.png" data-src="images/ocean-atlas/videos/web/privacy-motion.mp4" aria-hidden="true"></video>
+            <div class="atlas-card-caption">
+              <h3 id="atlas-privacy-title">Generative AI Safety <span aria-hidden="true">→</span></h3>
+              <p id="atlas-privacy-caption">Youth-centered AI · Child-centered AI · AI Evaluation</p>
+            </div>
+          </a>
+          <a class="atlas-card" href="research.html#others" data-view="research/past" aria-labelledby="atlas-past-title" aria-describedby="atlas-past-caption">
+            <img class="atlas-cover" src="images/ocean-atlas/theme-past-projects.png" width="1122" height="1402" alt="">
+            <video class="atlas-card-video" muted loop playsinline preload="none" poster="images/ocean-atlas/theme-past-projects.png" data-src="images/ocean-atlas/videos/web/past-projects-motion.mp4" aria-hidden="true"></video>
+            <div class="atlas-card-caption">
+              <h3 id="atlas-past-title">Accessibility and Inclusive AI <span aria-hidden="true">→</span></h3>
+              <p id="atlas-past-caption">Inclusive AI · DHH · BLV</p>
+            </div>
+          </a>
+        </div>
+      </section>
+    </div>
+  </div>
+<div class="home-reading">
+<section class="home-section about-section" id="about"><div class="section-label"><h2>About</h2></div><div class="section-copy about-copy"><p>The Social and Artificial Intelligence Technologies (SALT) Lab studies how people and AI can grow together. We ask how to design AI systems that empower people rather than replace them, how to build synergistic relationships between humans and AI agents, and how people evolve as AI capabilities increase. We pursue these questions across human–AI interaction, generative AI safety, and accessibility, designing and evaluating systems with the communities who use them.</p><p>Our research has received funding from the Danish Agency for Science and Higher Education, the Institute of Museum and Library Services, the National Artificial Intelligence Research Resource, the National Institute on Disability, Independent Living, and Rehabilitation Research, and the National Science Foundation, and from Alcatel-Lucent Bell Labs, Amazon, DJI, Google, IBM, Meta, OpenAI, and Roblox.</p></div></section>
+<section class="home-section people-section" id="people"><div class="section-label"><h2>People</h2></div><div class="people-directors"><h3 class="people-group-label">Directors</h3><div class="director-grid" id="directors"></div></div><div class="people-students"><h3 class="people-group-label" id="students-label">Current PhD Students</h3><div class="home-members" id="home-members" hidden></div></div><p class="section-actions people-actions"><a class="view-link" href="people.html" data-view="people">View all people <span aria-hidden="true">→</span></a></p></section>
+<section class="home-section" id="opportunities"><div class="section-label"><h2>Opportunities</h2></div><div class="section-copy"><p id="hiring">Openings: motivated students interested in qualitative and quantitative data analysis, graphic design, web/mobile app/smart contract development, and professional writing. Please send resume to <a class="text_href" href="https://yunhuang.web.illinois.edu">Prof. Yun Huang.</a> and <a class="text_href" href="https://yangwang.ischool.illinois.edu">Prof. Yang Wang.</a></p></div></section>
+<section class="home-section" id="publications"><div class="section-label"><h2>Publications</h2></div><div class="section-copy"><p>Papers and patents from the SALT Lab, with search, year filters and BibTeX for each entry.</p><p class="section-actions"><a class="view-link" href="https://scholar.google.com/citations?user=q-Ek65wAAAAJ&amp;hl=en&amp;view_op=list_works">View publications <span aria-hidden="true">→</span></a></p></div></section>
+<section class="home-section" id="funding"><div class="section-label"><h2>Funding &amp; Partnerships</h2></div><div class="section-copy"><div class="overview-grid" id="funding-overview"><div id="grants"><h3>Grants &amp; Funding</h3><p class="muted">Award history · dates as recorded</p></div><div id="sponsors"><h3>Sponsors</h3></div></div><p class="section-actions"><a class="view-link" href="partnerships.html" data-view="funding">View funding &amp; partnerships <span aria-hidden="true">→</span></a></p></div></section>
+</div></main>
+<dialog class="detail-layer" id="detail-layer" aria-labelledby="detail-title">
+  <button class="detail-close" type="button" aria-label="Back"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+  <div class="detail-scroll"><div class="detail-body"></div></div>
+</dialog>
+<footer class="site-footer" id="contact"><div class="footer-id"><a class="footer-brand" href="index.html">SALT Lab <span>Social and Artificial Intelligence Technologies</span></a><p>University of Illinois Urbana-Champaign</p></div><address class="footer-contact"><p class="eyebrow">Contact</p><p><a href="mailto:saltlab-ischool@illinois.edu">saltlab-ischool@illinois.edu</a></p><p>#5132, 614 E. Daniel St.,<br>Champaign, IL 61820</p><p><a href="https://twitter.com/salt_ischool">@salt_ischool ↗</a></p></address><div class="footer-tools"><a class="footer-top" href="#header">Back to top ↑</a></div></footer><nav class="depth-nav" id="depth-nav" aria-label="Page sections" hidden>
+  <button class="depth-nav-toggle" type="button" aria-expanded="false" aria-controls="depth-nav-list">Sections</button>
+  <svg class="depth-rail" aria-hidden="true" focusable="false"><g class="depth-ticks"></g><g class="depth-nodes"></g><g class="depth-dots"></g><g class="depth-crystal"><polygon class="c-glow" points="7,-1 15,6 8.5,15.5 -1,7.5"/><polygon class="c-left" points="7,0 8,7.5 8.5,14.5 0,7.5"/><polygon class="c-right" points="7,0 14,6 8,7.5"/><polygon class="c-low" points="8,7.5 14,6 8.5,14.5"/></g></svg>
+  <ol class="depth-nav-list" id="depth-nav-list">
+    <li><a href="#header"><span class="depth-label">Home</span></a></li>
+    <li><a href="#about"><span class="depth-label">About</span></a></li>
+    <li><a href="#people"><span class="depth-label">People</span></a></li>
+    <li><a href="#opportunities"><span class="depth-label">Opportunities</span></a></li>
+    <li><a href="#publications"><span class="depth-label">Publications</span></a></li>
+    <li><a href="#funding"><span class="depth-label">Funding</span></a></li>
+  </ol>
+</nav>
+</body>
+</html>

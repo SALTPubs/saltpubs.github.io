@@ -1,0 +1,112 @@
+/*
+ Original design: andreas08 (v2.0 - Jul 07, 2008) - A free xhtml/css website template by Andreas Viklund.
+ Modified by Yun Huang
+ For more information, see http://andreasviklund.com/templates/andreas08/
+ */
+
+/* Body and tag styles */
+
+/* {margin:0; padding:0;}*/
+div, #logosection h1,#logosection h2,#logosection h3,#logosection h4,#navigation ul, #subcontent ul {margin:0 0 8 0; padding:0;}
+body {font:80% Verdana,Tahoma,Arial,sans-serif; line-height:1.4em; text-align:center; color:#303030; background:#303030;}  /* #303030 change the background color back to Grey #e8eaec*/
+a {color:#303030; font-weight:bold; text-decoration:none; background-color:inherit;} /*#04325a*/
+a.text_href {color:#eb790e; font-weight:bold; text-decoration:none; background-color:inherit;} /*#04325a*/
+a:hover {color:#FFA500; text-decoration:none; background-color:inherit;} /*#2a5a8a dark blue*/
+a img {border:none;}
+td {vertical-align:top;font-size:11px;padding:0px}
+table {border-spacing:0px;}
+/*
+ img.left,img.center,img.right {padding:4px; border:1px solid #a0a0a0;}
+ img.left {float:left; margin:0 12px 5px 0;}
+ img.center {display:block; margin:0 auto 5px auto;}
+ img.right {float:right; margin:0 0 5px 12px;}
+ */
+
+/* Header and navigation styles */
+#container {width:760px; margin:20px auto; padding:2px 0; text-align:left; background:#ffffff; color:#303030; border:2px solid #a0a0a0;}/*a0a0a0*/
+#logosection {float:left; height:100px;  width:400px;  }
+#picture {margin:5px 0 0 0; padding:7px 0 0 0; float:right; height:80px;  width:220px;  }
+
+#header {height:115px; width:758px; margin:0 1px 1px 1px; background-color:#ffffff;  padding:15px 0 0 0; } /* #467aa7 303030 is black, ffffff is white*/
+#header img {background-color:white; padding:2px;}
+#header a {padding:1px 6px 0 0px; font-size:1.2em; line-height:1.4em; background-color:inherit;  letter-spacing:0px; font-weight:normal;color:black;} /*color:#FFE100;*/
+
+#header a:hover {color:#FFA500; text-decoration:none;} /*#F4C500 #F4C500  orange*/
+#header h1 {margin:5 5px 0 10px; padding:0px 0px 0px 0px; font-size:2.5em; background-color:inherit;  letter-spacing:-1px; font-weight:bolder; color:#eb790e;}
+#header h2 {margin:0 0 0 30px; padding:0 0 0 0; font-size:1.4em; background-color:inherit;  letter-spacing:-1px; font-weight:normal;}
+#header h3 {margin:2px 0 0 50px; padding:0 0 0 0;  font-size:1.2em; background-color:inherit;  letter-spacing:-1px; font-weight:normal; }
+#header h4 {margin:1px 0 0 70px; padding:0px 0 0px 0;  font-size:1.1em; background-color:inherit;  letter-spacing:-1px; font-weight:normal;}
+#navigation {height:2.2em; line-height:2.2em; width:758px; margin:0 1px; background:#303030; font-size:1.1em; } /* color:#ffffff;  #578bb8 font-size:1.4em; change height or line-height can make this line wider*/
+#navigation li {float:left; list-style-type:none; border-right:1px solid #ffffff; white-space:nowrap;}
+#navigation li a {display:block; padding:0 10px; font-size:0.8em; font-weight:normal; text-transform:uppercase; text-decoration:none; background-color:inherit; color: #ffffff;}
+* html #navigation a {width:1%;}
+#navigation a.selected{background:#303030; color:#eb790e;  } /*text-decoration:none;#183d5e*/
+#navigation a:hover {background:#303030; color:#FFA500;  } /*text-decoration:none;#183d5e*/
+
+/* Sidebar styles */
+#subcontent {float:left; margin:0 0 auto 10px; width:130px; padding:20px 20px 10px 0; line-height:1.4em;}
+#subcontent h2 {display:block; margin:0 0 15px 0; font-size:1.6em; font-weight:normal; text-align:left; letter-spacing:-1px; color:#303030; background-color:inherit;} /*505050*/
+#subcontent p {margin:0 0 16px 0; font-size:0.9em;}
+
+/* Content styles */
+#maincontent {float:center; width:680px; font-size:0.9em; padding:20px 20px 0 30px;}
+.content {float:right; margin:5px 15px 0 0; width:530px; font-size:0.9em; padding:20px 20px 0 0px;}
+.calendar_content {float:right;}
+#maincontent h2, .content h2 {display:block; margin:0 0 16px 0; font-size:1.7em; font-weight:normal; letter-spacing:-1px; color:#303030; background-color:inherit; } /*#003865 #505050*/
+.content h2 a {font-weight:normal;}
+.content h3 {margin:5px 0 5px 0; font-size:1.3em; letter-spacing:-1px; color:#303030; font-family: 'Gill Sans MT', Verdana, sans-serif, Arial, Helvetica;} /*#64614E */
+.content a:hover,#subcontent a:hover {text-decoration:none;}
+.peoplePic {float:left; margin:5px 0 0 0; padding:7px 0 0 0; height:90px;  width:70px; }
+.peopleDes {float:right; margin:5px 0 0 0; height:90px;  width:450px; padding:7px 0 0 0; overflow:hidden; }
+.advisorPic {float:left; margin:5px 0 0 0; padding:7px 0 0 0; height:95px;  width:70px; }
+.advisorDes {float:right; margin:5px 0 0 0; height:95px;  width:450px; padding:7px 0 0 0; overflow:hidden; }
+
+
+.peopleNoPic { margin:5px 0 0 0; padding:7px 0 0 0; height:10px;  width:0; }
+.peopleDesNoPic { margin:5px 0 0 0; height:15px;  width:500px; padding:0 0 0 0; }
+
+.eventDate {margin:2px 0 0 0; padding:0 0 0 0;  width:100px; }
+.eventInfor {margin:2px 0 0 0; padding:0 0 0 0; width:420px; }
+
+.content ul, .content ol {margin:0 5px 16px 35px;}
+.content dl {margin:0 5px 10px 25px;}
+.content dt {font-weight:bold; margin-bottom:5px;}
+.content dd {margin:0 0 10px 15px;}
+
+/* Menublock styles */
+.menublock {margin:0 0 20px 4px; font-size:0.9em;}
+.menublock li {list-style:none; display:block; padding:2px; margin-bottom:2px;}
+.menublock li a {font-weight:bold; text-decoration:none;}
+.menublock li a:hover {text-decoration:none;}
+.menublock li ul {margin:3px 0 3px 15px; font-size:1em; font-weight:normal;}
+.menublock li ul li {margin-bottom:0;}
+.menublock li ul a {font-weight:normal;}
+
+/* Footer styles */
+#acknowledge {clear:both; width:700px;  margin:0 0px; font-size:0.8em; color:#303030; align:"right" }
+#acknowledge a {clear:both; width:700px; font-size:1.0em; color:#303030; align:"right" ; font-weight:normal;}
+#footer {clear:both; width:700px; padding:5px 0; margin:0 1px; font-size:0.9em; background-color:inherit; color:#505050; } /* color:#f0f0f0; background:#303030; #04325a*/
+#footer p {padding:0; margin:0; text-align:right;}
+#footer a {color:#f0f0f0; background-color:inherit; font-weight:bold;}
+#footer a:hover {color:#ffffff; background-color:inherit; text-decoration: none;}
+
+/* Misc classes and styles */
+.splitcontentleft {float:left; width:48%;}
+.splitcontentright {float:right; width:48%;}
+.clear {clear:both;}
+.small {font-size:0.8em;}
+.hide {display:none;}
+.textcenter {text-align:center;}
+.textright {text-align:right;}
+.important {color:#f02025; background-color:inherit; font-weight:bold;}
+.box {margin:0 0 20px 0; padding:11px; border:1px solid #c0c0c0; background-color:#fafbfc; color:#505050; line-height:1.5em;} /*#303030*/
+.gotop{text-align: right;}
+
+.publications_box {
+    border: 0px solid #000;
+    padding: 10px;
+    font-size: 0.9em;
+    display: none;
+    font:80% Verdana,Tahoma,Arial,sans-serif;
+}
+

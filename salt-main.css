@@ -1,0 +1,254 @@
+/* 主站专用。只由改造后的页面加载；不修改 SALT_files/salt.css 或独立项目站。 */
+/* 本地字体及 OFL 许可见 fonts/：标题 Space Grotesk，正文 IBM Plex Sans。 */
+:root {
+  --font-heading:'Geist',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;
+  --font-serif:var(--font-heading);
+  --font-mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Consolas,monospace;
+  --font-sans:'Inter Tight',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;
+  /* 字号与行高 */
+  --fs-label:11px; --fs-small:13px; --fs-body:16px; --fs-reading:17px; --fs-lead:19px;
+  --fs-h4:22px; --fs-h3:26px; --fs-h2:clamp(34px,3.1vw,46px);
+  --lh-body:1.7; --lh-reading:1.75; --lh-heading:1.15;
+  --track-label:.14em;
+  /* 宽度与间距：首屏、各栏目与页脚共用同一内容框 */
+  --measure:68ch; --content-max:1320px; --gutter:clamp(22px,6vw,96px);
+  --page-inset:max(var(--gutter), calc((100% - var(--content-max)) / 2));
+  --space-1:8px; --space-2:12px; --space-3:16px; --space-4:24px; --space-5:40px; --space-6:64px; --space-7:96px; --space-8:128px;
+  /* 连续下潜的水色：首屏底 → About → People → Publications/News → Funding/页脚 */
+  --depth-hero:#0d3f55; --depth-about:#0b364b; --depth-people:#0a2f43; --depth-ink:#08283b; --depth-trench:#072234; --depth-floor:#061c2c;
+}
+.salt-main { --ink:#020d15; --paper:#eeeae2; --muted:#b3bec3; --copper:#d69968; --line:#68818e55; margin:0; background:var(--ink); color:var(--paper); font:var(--fs-body)/var(--lh-body) var(--font-sans); -webkit-font-smoothing:antialiased; }
+.salt-main * { box-sizing:border-box; }
+.salt-main { color-scheme:dark; }
+.salt-main [hidden] { display:none; }
+.salt-main a { color:inherit; text-decoration:none; overflow-wrap:anywhere; }
+.salt-main :is(a,button,summary,input,select):focus-visible { outline:2px solid var(--copper); outline-offset:5px; }
+.salt-main :is(h1,h2,h3,p) { overflow-wrap:break-word; }
+.salt-main :is(h1,h2,h3,h4) { font-weight:400; line-height:var(--lh-heading); }
+.salt-main :is(h1,h2,h3,h4,h5,.footer-brand) { font-family:var(--font-heading); font-variation-settings:normal; }
+.salt-main img { max-width:100%; }
+.salt-main button, .salt-main input, .salt-main select { font:inherit; }
+.salt-main button, .salt-main summary { cursor:pointer; }
+.salt-main .eyebrow { color:var(--copper); font:400 var(--fs-label)/1.6 var(--font-sans); letter-spacing:var(--track-label); text-transform:uppercase; }
+.salt-main .muted { color:var(--muted); font-size:14px; }
+.salt-main :is(.site-skip,.atlas-skip) { position:fixed; top:-100px; left:20px; z-index:20; padding:12px 18px; background:#102936; }
+.salt-main :is(.site-skip,.atlas-skip):focus { top:12px; }
+.salt-main :is(h2,h3,[id]) { scroll-margin-top:24px; }
+.site-inner .atlas-header { display:flex; gap:7.6vw; align-items:center; min-height:72px; padding:14px 3.6vw; border-bottom:1px solid var(--line); position:relative; z-index:5; }
+.site-inner .atlas-brand { display:flex; align-items:center; gap:14px; font-family:var(--font-serif); font-size:21px; letter-spacing:.26em; }
+.site-inner .atlas-brand img { display:block; }
+.salt-main .site-main { width:min(1200px,87%); margin:0 auto; padding:65px 0 96px; min-height:65vh; }
+.salt-main .page-heading { margin-bottom:58px; padding-bottom:32px; border-bottom:1px solid var(--line); }
+.salt-main .page-heading h1 { font-size:clamp(48px,6vw,86px); line-height:1.1; margin:12px 0 0; letter-spacing:-.035em; }
+.salt-main .reading-layout { position:relative; padding-left:240px; }
+.salt-main .reading-layout:not(:has(#subcontent)) { padding-left:0; max-width:1000px; }
+.salt-main #subcontent { position:absolute; left:0; top:0; width:185px; font-size:13px; }
+.salt-main #subcontent a { color:var(--muted); text-decoration:none; display:inline-block; padding:5px 0; line-height:1.5; }
+.salt-main #subcontent a:hover { color:var(--copper); }
+.salt-main .menublock { list-style:none; margin:0; padding:0; }
+.salt-main .menublock ul { list-style:none; padding:0 0 10px 14px; font-size:12px; border-left:1px solid var(--line); margin:8px 0; }
+.salt-main :is(.content,#maincontent) { min-width:0; margin:0 0 52px; color:#c6d0d3; }
+.salt-main :is(.content,#maincontent) h2 { color:var(--paper); font-size:clamp(29px,3vw,42px); line-height:1.2; margin:0 0 28px; border-bottom:1px solid var(--line); padding-bottom:16px; clear:both; }
+.salt-main :is(.content,#maincontent) h3 { color:var(--paper); font-size:27px; line-height:1.3; margin:32px 0 14px; clear:both; }
+.salt-main :is(.content,#maincontent) p { margin:0 0 22px; }
+.salt-main :is(.content,#maincontent) p:has(.wrap-image) { display:flow-root; }
+.salt-main .wrap-image { float:left; width:140px; height:auto; max-height:140px; object-fit:contain; margin:0 24px 15px 0; border:1px solid var(--line); }
+.salt-main .content :is(ul,ol) { padding-left:24px; }
+.salt-main :is(.peoplePic,.peoplepic,.advisorPic) { float:left; width:80px; margin:0 24px 18px 0; }
+.salt-main :is(.peoplePic,.peoplepic,.advisorPic) img { display:block; width:80px; height:auto; border:1px solid var(--line); }
+.salt-main :is(.peopleDes,.peopledes,.advisorDes) { margin:0 0 30px 104px; min-height:116px; }
+.salt-main :is(.peopleDes,.peopledes,.advisorDes) > a:first-child { font-size:20px; }
+.salt-main :is(.peopleDes,.peopledes,.advisorDes) p { margin-top:10px; font-size:15px; }
+.salt-main .peopleDesNoPic { padding:11px 0; border-bottom:1px solid #68818e30; }
+.salt-main .peopleDesNoPic + br { display:none; }
+.salt-main .publications_box { display:none; padding:20px; background:#0a1a24; border-left:1px solid var(--copper); overflow-wrap:anywhere; margin:16px 0; font-size:14px; }
+.salt-main .relatedPublications { border:1px solid var(--line); background:transparent; color:var(--copper); padding:7px 12px; font-size:13px; }
+.salt-main .publication-filters { display:flex; flex-wrap:wrap; gap:20px; align-items:end; margin:24px 0; }
+.salt-main .publication-filters label { display:grid; gap:6px; color:var(--muted); font-size:13px; }
+.salt-main .publication-filters input { width:min(380px,100%); }
+.salt-main :is(input,select) { background:#0a1a24; color:var(--paper); border:1px solid #68818e99; border-radius:0; padding:10px 12px; max-width:100%; }
+.salt-main #publication-count { flex-basis:100%; font-size:13px; color:var(--muted); margin:0; }
+.salt-main .publication { border-bottom:1px solid var(--line); padding:0 0 25px; margin:0 0 26px; }
+.salt-main .publication .pub-title { font:23px/1.4 var(--font-serif); color:var(--paper); margin:8px 0; }
+.salt-main .publication .pub-authors { font-size:14px; color:var(--muted); }
+.salt-main .publication .pub-venue { font-size:14px; color:#c6d0d3; }
+.salt-main .publication details { font-size:13px; margin-top:12px; }
+.salt-main .publication summary { color:var(--copper); width:fit-content; }
+.salt-main .publication pre { white-space:pre-wrap; overflow-wrap:anywhere; background:#0a1a24; padding:18px; font:12px/1.7 monospace; }
+.salt-main .archive-note { border-left:1px solid var(--copper); padding:12px 18px; background:#0a1a24; color:var(--muted); font-size:14px; }
+.salt-main .page-heading + .reading-layout .calendar-content { width:100%; }
+.salt-main #calendar { margin:32px 0; }
+.salt-main .fc { font-size:14px; }
+.salt-main .fc th, .salt-main .fc td { border-color:var(--line); }
+.salt-main .fc-unthemed .fc-today { background:#173443; }
+.salt-main .fc-state-default { color:var(--paper); background:#102936; border:1px solid var(--line); box-shadow:none; text-shadow:none; }
+.salt-main .fc-state-active { background:#345365; }
+.salt-main .fc-toolbar h2 { font:28px/1.3 var(--font-serif); border:0; padding:0; margin:0; }
+.salt-main .fc-event { background:#18445a; border-color:#40758d; color:#fff; }
+.salt-main .event-archive { margin-top:30px; }
+.salt-main #event-list { padding-left:20px; }
+.salt-main #event-list li { padding:8px 0; }
+.salt-main.page-partnerships .content p { display:flex; flex-wrap:wrap; gap:28px; align-items:center; }
+.salt-main.page-partnerships .content p br { display:none; }
+.salt-main.page-partnerships .content p a { background:#e8ebea; padding:22px; min-width:150px; display:flex; align-items:center; justify-content:center; min-height:105px; color:#14232b; }
+.salt-main.page-partnerships .content img { object-fit:contain; max-width:220px; }
+.salt-main .partner-wordmark { font-size:26px; letter-spacing:-.03em; }
+.salt-main table { max-width:100%; border-collapse:collapse; }
+.salt-main td, .salt-main th { padding:10px; text-align:left; overflow-wrap:anywhere; }
+.salt-main .home-reading { width:min(1240px,87%); margin:0 auto; padding:40px 0 60px; }
+.salt-main .home-section { display:grid; grid-template-columns:220px minmax(0,1fr); gap:55px; padding:64px 0; border-top:1px solid var(--line); }
+.salt-main .section-label h2 { font-size:38px; line-height:1.15; margin:12px 0 18px; }
+.salt-main .section-copy { color:#c6d0d3; font-size:17px; }
+.salt-main .section-copy > p:first-child { margin-top:0; }
+.salt-main .section-copy font { color:var(--copper); }
+.salt-main .section-copy h3 { color:var(--paper); font-size:28px; margin:0 0 12px; }
+.salt-main .opportunities { border-left:1px solid var(--copper); padding-left:24px; margin-top:36px; }
+.salt-main .opportunities p { font-size:15px; }
+.salt-main .director-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:40px; }
+.salt-main .director { display:grid; grid-template-columns:70px minmax(0,1fr); align-content:start; gap:22px; }
+.salt-main .director .eyebrow { margin:0; }
+.salt-main .director h3 { font-size:32px; margin:9px 0; line-height:1.15; }
+.salt-main .director p:not(.eyebrow) { color:var(--muted); font-size:14px; margin:16px 0; line-height:1.8; }
+.salt-main .director .text-link { display:inline-block; font-size:14px; padding:5px 0; }
+.salt-main .news-entry { margin:0; padding:17px 0; border-bottom:1px solid var(--line); }
+.salt-main .news-entry:first-child { padding-top:0; }
+.salt-main .grant-list p { margin:0 0 24px; font-size:15px; line-height:1.85; }
+.salt-main .contact-email { font:clamp(21px,3vw,35px)/1.5 var(--font-serif); }
+.salt-main .site-footer { width:87%; max-width:1240px; margin:0 auto; border-top:1px solid var(--line); padding:35px 0 45px; display:flex; flex-wrap:wrap; gap:20px 40px; justify-content:space-between; color:var(--muted); font-size:12px; }
+.salt-main .footer-brand { font:22px/1.4 var(--font-serif); color:var(--paper); }
+.salt-main .footer-brand span { display:block; font:12px/1.6 var(--font-sans); letter-spacing:.02em; margin-top:6px; color:var(--muted); }
+.salt-main .site-footer a:hover { color:var(--copper); }
+@media(max-width:1000px) {
+ .salt-main .home-section { grid-template-columns:180px minmax(0,1fr); gap:32px; }
+ .salt-main .director-grid { grid-template-columns:1fr; }
+ .salt-main .reading-layout { padding-left:200px; }
+ .salt-main #subcontent { width:165px; }
+}
+@media(max-width:700px) {
+ .site-inner .atlas-header { flex-wrap:wrap; gap:16px; padding:20px 6vw; }
+ .salt-main .atlas-brand span { font-size:19px; }
+ .salt-main .atlas-brand img { width:30px; height:30px; }
+ .salt-main .site-main { width:86%; padding:40px 0 60px; }
+ .salt-main .page-heading { margin-bottom:30px; padding-bottom:24px; }
+ .salt-main .reading-layout { padding-left:0; }
+ .salt-main #subcontent { position:static; width:auto; margin:0 0 35px; border-bottom:1px solid var(--line); padding-bottom:20px; }
+ .salt-main .menublock { display:flex; flex-wrap:wrap; gap:8px 22px; }
+ .salt-main .menublock ul { display:none; }
+ .salt-main :is(.content,#maincontent) { font-size:15px; margin-bottom:36px; }
+ .salt-main :is(.peopleDes,.peopledes,.advisorDes) { margin-left:90px; min-height:120px; }
+ .salt-main :is(.peoplePic,.peoplepic,.advisorPic) { width:68px; margin-right:22px; }
+ .salt-main :is(.peopleDes,.peopledes,.advisorDes) > a:first-child { font-size:18px; }
+ .salt-main .home-reading { width:86%; padding-top:15px; }
+ .salt-main .home-section { grid-template-columns:1fr; gap:20px; padding:40px 0; }
+ .salt-main .section-label h2 { font-size:35px; margin-bottom:0; }
+ .salt-main .section-copy { font-size:16px; }
+ .salt-main .director-grid { gap:35px; }
+ .salt-main .director { gap:20px; grid-template-columns:60px minmax(0,1fr); }
+ .salt-main .director h3 { font-size:30px; }
+ .salt-main .publication-filters { display:grid; grid-template-columns:minmax(0,1fr); }
+ .salt-main .publication .pub-title { font-size:20px; }
+ .salt-main .fc-toolbar { display:flex; flex-wrap:wrap; gap:14px; align-items:center; justify-content:center; }
+ .salt-main .fc-toolbar > * { float:none; margin:0; }
+ .salt-main .fc-toolbar .fc-clear { display:none; }
+ .salt-main .fc-toolbar h2 { font-size:23px; }
+ .salt-main .fc { font-size:11px; }
+ .salt-main .wrap-image { width:100px; margin-right:18px; }
+ .salt-main .site-footer { width:86%; display:block; }
+}
+/* ---------- 紧凑页脚（全站）：名称 | 联系方式横向展开 | Motion 开关与返回顶部 ---------- */
+.salt-main .site-footer { display:grid; grid-template-columns:minmax(180px,250px) minmax(0,1fr) auto; gap:24px 48px; align-items:start; width:auto; max-width:none; margin:0 var(--page-inset); font-size:var(--fs-small); }
+.salt-main .footer-brand { font:400 22px/1.3 var(--font-serif); }
+.salt-main .footer-brand span { max-width:250px; }
+.salt-main .footer-id p { margin:10px 0 0; }
+.salt-main .footer-contact { display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 28px; font-style:normal; line-height:1.7; }
+.salt-main .footer-contact .eyebrow { flex-basis:100%; margin:0 0 4px; }
+.salt-main .footer-contact p { margin:0; }
+.salt-main .footer-label { color:#82959c; margin-right:4px; }
+.salt-main .footer-tools { display:flex; flex-direction:column; align-items:flex-end; gap:10px; white-space:nowrap; }
+.salt-main .footer-tools a { color:var(--muted); }
+
+/* ---------- 成员列表（首页、详情窗口与 people.html 共用）；头像为正方形容器内的圆形裁剪 ---------- */
+.salt-main .member-photo { display:block; width:72px; height:72px; aspect-ratio:1; object-fit:cover; border-radius:50%; border:1px solid var(--line); background:#0a1a24; -webkit-user-drag:none; }
+.salt-main .member-initials { display:grid; place-items:center; color:var(--muted); font:400 15px/1 var(--font-sans); letter-spacing:.08em; }
+.salt-main .director { grid-template-columns:84px minmax(0,1fr); }
+.salt-main .director-photo { width:84px; height:84px; margin-top:4px; }
+.salt-main .detail-group .director { grid-template-columns:112px minmax(0,1fr); }
+.salt-main .detail-group .director-photo { width:112px; height:112px; }
+.salt-main .member-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:30px 32px; margin-top:20px; }
+.salt-main .member { display:grid; grid-template-columns:72px minmax(0,1fr); gap:18px; align-content:start; }
+.salt-main .member h4 { margin:0; color:var(--paper); font:400 var(--fs-h4)/1.25 var(--font-serif); }
+.salt-main .member-role { margin:4px 0 0; color:var(--copper); font:400 13px/1.5 var(--font-sans); letter-spacing:.02em; }
+.salt-main .director .eyebrow { font:400 13px/1.5 var(--font-sans); letter-spacing:.02em; text-transform:none; }
+.salt-main .member-bio { margin:10px 0 0; color:var(--muted); font-size:14px; line-height:1.7; }
+.salt-main .member-keywords { margin:10px 0 0; color:#8b9ea5; font-size:12px; line-height:1.7; }
+.salt-main .member-links { display:flex; flex-wrap:wrap; gap:4px 16px; margin:10px 0 0; font-size:13px; }
+.salt-main .member-grid-full { gap:40px 44px; }
+.salt-main .member-grid-full .member { grid-template-columns:96px minmax(0,1fr); gap:22px; }
+.salt-main .member-grid-full .member-photo { width:96px; height:96px; }
+.salt-main .member-grid-full .member-bio { color:#c6d0d3; font-size:15px; }
+.salt-main .detail-jumps { display:flex; flex-wrap:wrap; gap:8px 24px; margin:0 0 12px; font-size:13px; letter-spacing:.06em; }
+.salt-main .detail-group { margin-top:40px; padding-top:30px; border-top:1px solid var(--line); }
+.salt-main .detail-group > h3 { margin:0 0 26px; color:var(--paper); font-size:clamp(28px,3vw,38px); line-height:1.2; }
+.salt-main .detail-list { margin:0; padding-left:20px; font-size:14px; line-height:1.7; }
+.salt-main .detail-list li { padding:5px 0; }
+.salt-main .detail-alumni { columns:2 320px; column-gap:40px; }
+.salt-main .detail-alumni li { break-inside:avoid; }
+.salt-main .detail-people { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:32px; }
+.salt-main .detail-person { display:grid; grid-template-columns:72px minmax(0,1fr); gap:20px; align-content:start; font-size:15px; }
+.salt-main .detail-person p { margin:0 0 10px; }
+.salt-main .people-directory { color:#c6d0d3; }
+.salt-main .people-directory .detail-group:first-of-type { margin-top:24px; }
+@media (max-width:700px) {
+  .salt-main .site-footer { display:block; width:auto; }
+  .salt-main .site-footer > * + * { margin-top:24px; }
+  .salt-main .footer-contact { flex-direction:column; gap:2px; }
+  .salt-main .footer-tools { flex-direction:row; align-items:center; gap:22px; }
+  .salt-main .director { grid-template-columns:64px minmax(0,1fr); }
+  .salt-main .director-photo, .salt-main .detail-group .director-photo { width:64px; height:64px; }
+  .salt-main .detail-group .director { grid-template-columns:64px minmax(0,1fr); }
+  .salt-main .member-grid, .salt-main .detail-people { grid-template-columns:1fr; }
+  .salt-main .member-grid-full .member { grid-template-columns:72px minmax(0,1fr); gap:18px; }
+  .salt-main .member-grid-full .member-photo { width:72px; height:72px; }
+  .salt-main .detail-person { grid-template-columns:60px minmax(0,1fr); gap:16px; }
+  .salt-main .detail-person .member-photo { width:60px; height:60px; }
+}
+
+/* ================= 视觉精修：字体系统（全站） =================
+   标题 / Display：Geist 300；正文与人名：Inter Tight 300（强调最多 400）；小标签与编号：JetBrains Mono 400 大写。全站不使用 500 以上字重。 */
+.salt-main { font-weight:300; }
+.salt-main :is(button,input,select,textarea,label) { font-weight:300; }
+.salt-main :is(h1,h2,h3,h4,h5,h6,.footer-brand) { font-family:var(--font-heading); font-weight:300; letter-spacing:-.02em; font-variation-settings:normal; font-optical-sizing:auto; }
+.salt-main :is(b,strong,th,dt) { font-weight:400; }
+.salt-main :is(.eyebrow,.detail-subhead,.detail-project h5) { font-family:var(--font-mono); font-weight:400; letter-spacing:.16em; text-transform:uppercase; }
+.salt-main .footer-brand span { font-family:var(--font-sans); font-weight:300; letter-spacing:.01em; }
+.site-inner .atlas-brand { font-family:var(--font-heading); font-weight:300; }
+
+/* ================= 行内文字链接：细直线 → 悬停时缓慢流动的正弦波浪线 ================= */
+@property --line-a { syntax:'<number>'; inherits:false; initial-value:1; }
+.salt-main :is(.home-reading,.site-main,.detail-body,.footer-contact,.people-directory) a:not(.view-link):not(.relatedPublications):not(#subcontent a):not(.partner-logos a):not(.sponsor-logos a):not(.detail-switch a):not(.director-photo-link) {
+  color:#e2c3a1; font-weight:300; text-decoration:none; padding-bottom:3px;
+  background-image:linear-gradient(rgba(226,195,161,calc(.5 * var(--line-a))), rgba(226,195,161,calc(.5 * var(--line-a)))), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='5' viewBox='0 0 12 5'%3E%3Cpath d='M0 2.5 Q3 .4 6 2.5 T12 2.5' fill='none' stroke='%23e3c4a2' stroke-opacity='.85' stroke-width='1'/%3E%3C/svg%3E");
+  background-repeat:no-repeat, repeat-x; background-position:0 100%, 0 100%; background-size:100% 1px, 12px 0;
+  -webkit-box-decoration-break:clone; box-decoration-break:clone;
+  transition:--line-a .35s ease, background-size .35s ease, color .25s ease; }
+.salt-main :is(.home-reading,.site-main,.detail-body,.footer-contact,.people-directory) a:not(.view-link):not(.relatedPublications):not(#subcontent a):not(.partner-logos a):not(.sponsor-logos a):not(.detail-switch a):not(.director-photo-link):is(:hover,:focus-visible) {
+  --line-a:0; color:#f1dcc6; background-size:100% 1px, 12px 5px; animation:link-wave 1.8s linear infinite; }
+@keyframes link-wave { to { background-position:0 100%, 12px 100%; } }
+@media (prefers-reduced-motion: reduce) { .salt-main a:is(:hover,:focus-visible) { animation:none !important; } }
+
+/* ================= 声呐按钮（可复用主按钮）：文字 → 细箭头 → 4px 浅青圆点；细环定时 ping，悬停连续双环 ================= */
+.salt-main.salt-main :is(.home-reading,.detail-body,.site-main) :is(.view-link,.relatedPublications) {
+  --sonar:247,180,116; display:inline-flex; align-items:center; gap:10px; padding:8px 2px; border:0; border-radius:0; background:none; box-shadow:none;
+  color:#e4eef0; font:300 15px/1.4 var(--font-sans); letter-spacing:.02em; text-transform:none; text-decoration:none; cursor:pointer; }
+.salt-main.salt-main :is(.home-reading,.detail-body,.site-main) :is(.view-link,.relatedPublications):hover { background:none; color:#ffffff; }
+.salt-main .sonar-arrow { display:inline-block; font-family:var(--font-sans); font-weight:300; transition:transform .35s ease; }
+.salt-main :is(.view-link,.relatedPublications):is(:hover,:focus-visible) .sonar-arrow { transform:translateX(5px); }
+.salt-main .sonar { position:relative; flex:none; width:4px; height:4px; margin-left:6px; }
+.salt-main .sonar::before { content:''; position:absolute; inset:0; border-radius:50%; background:radial-gradient(circle, #fff4e6 0, #ffd3a1 45%, rgb(var(--sonar)) 100%); box-shadow:0 0 4px 1px rgba(var(--sonar),.55), 0 0 12px 2px rgba(var(--sonar),.22); }
+.salt-main .sonar i { position:absolute; left:-8px; top:-8px; width:20px; height:20px; border-radius:50%; border:.5px solid rgba(var(--sonar),.9); transform:scale(.2); box-sizing:border-box; opacity:0; animation:sonar-ping 4.6s ease-out infinite; }
+.salt-main .sonar i + i { animation:none; }
+.salt-main :is(.view-link,.relatedPublications):is(:hover,:focus-visible) .sonar i { animation:sonar-ring 1s ease-out infinite; }
+.salt-main :is(.view-link,.relatedPublications):is(:hover,:focus-visible) .sonar i + i { animation:sonar-ring 1s ease-out .5s infinite; }
+@keyframes sonar-ping { 0% { transform:scale(.2); opacity:.8; } 24% { transform:scale(.95); opacity:0; } 100% { transform:scale(.95); opacity:0; } }
+@keyframes sonar-ring { 0% { transform:scale(.2); opacity:.8; } 100% { transform:scale(1); opacity:0; } }
+@media (prefers-reduced-motion: reduce) { .salt-main .sonar i { animation:none !important; } .salt-main .sonar-arrow { transition:none; } }

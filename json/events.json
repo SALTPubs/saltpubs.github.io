@@ -1,0 +1,94 @@
+[
+ {  "title": "CSCW",
+    "start": "2016-02-28",
+    "end": "2016-03-03",
+    "url": "https://cscw.acm.org/2016/index.php"
+ },
+ {  "title": "Brown Bag",
+    "start": "2016-02-24",
+    "end": "2016-02-25",
+    "url": "http://ischool.syr.edu/events/view/brown-bag/"
+ },
+ {  "title": "Andrea Tapia -Brown Bag",
+    "start": "2015-10-01",
+    "end": "2015-10-03",
+    "url": "http://ischool.syr.edu/events/view/brown-bag/"
+ },
+ {
+    "title": "SOUPS 2015",
+    "start": "2015-07-22",
+    "end": "2015-07-24",
+	"url":"https://cups.cs.cmu.edu/soups/2015/"
+  },
+ {
+    "title": "CSST 2015",
+    "start": "2015-07-20",
+    "end": "2015-07-24"
+  },
+  {
+    "title": "CI 2015",
+    "start": "2015-05-31",
+    "end": "2015-06-02",
+	"url":"https://sites.lsa.umich.edu/collectiveintelligence/"
+  },
+  {
+    "title": "W4A 2015",
+    "start": "2015-05-18",
+    "end": "2015-05-20",
+	"url":"http://www.w4a.info/2015/"
+  },
+  {
+    "title": "Mobile HCI 2015",
+    "start": "2015-08-24",
+    "end": "2015-08-27",
+	"url":"http://mobilehci.acm.org/2015/"
+  },
+  {
+	"id": "999",
+    "title": "CAN group",
+    "start": "2015-04-14T14:00:00-05:00",
+    "end": "2015-04-14T15:30:00-05:00"
+  },
+  {
+    "title": "CHI 2015",
+    "start": "2015-04-18",
+    "end": "2015-04-23",
+	"url":"http://chi2015.acm.org/"
+  },
+  {
+    "title": "iConference 2015",
+    "start": "2015-03-26",
+    "end": "2015-03-26",
+	"url":"http://ischools.org/the-iconference/"
+  },
+  {
+    "title": "CSCW 2015",
+    "start": "2015-03-16",
+    "end": "2015-03-16",
+	"url":"http://cscw.acm.org/2015/index.php/"
+  },
+  {
+    "title": "NSF Site Visit",
+    "start": "2015-03-06",
+    "end": "2015-03-06",
+	"url":"http://www.nsf.org/"
+  },
+  {
+    "title": "SU University Lectures - Andreas Weigend",
+    "start": "2015-03-03",
+    "end": "2015-03-03",
+	"url":"http://www.weigend.com/"
+  },
+  {
+    "title": "Nancy Marksbury, Brown Bag Seminar",
+    "start": "2015-02-25",
+    "end": "2015-02-25",
+	"url":"http://ischool.syr.edu/research/brownbags.aspx/"
+  },
+  {
+    "title": "iSchool Brown Bag Talks",
+    "start": "2015-02-12",
+    "end": "2015-02-12",
+	"url":"http://ischool.syr.edu/research/brownbags.aspx/"
+  }
+]

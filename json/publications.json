@@ -1,0 +1,1608 @@
+publicationsL = [
+
+    {
+        "citationKey": "Commun2024",
+        "entryType": "INPROCEEDINGS",
+        "entryTags":
+        {
+            "AUTHOR": "N. Bosch, A. Chan, J. Davis, R. Gutiérrez, J. He, K. Karahalios, S. Koyejo, M. Loui, R. Mendenhall, M. Sanfilippo, H. Tong, L. Varshney, Y. Wang",
+            "TITLE": "Artificial Intelligence, Social Responsibility, and the Roles of the University",
+            "BOOKTITLE": "Communications of the ACM",
+            "ADDITIONAL_INFO": "[Journal paper]",
+            "YEAR": "2024"
+        },
+        "publicationKey": "ai"
+    },
+    {
+        "citationKey": "USENIX2024",
+        "entryType": "INPROCEEDINGS",
+        "entryTags":
+        {
+            "AUTHOR": "T. Sharma, L. Kyi, Y. Wang, A. Biega",
+            "TITLE": "``I'm not convinced that they don't collect more than is necessary'': User-Controlled Data Minimization Design in Search Engines",
+            "BOOKTITLE": "Proceedings of the 2024 USENIX Security Symposium",
+            "ADDITIONAL_INFO": "[Conference paper]",
+            "YEAR": "2024"
+        },
+        "publicationKey": "security"
+    },
+    {
+        "citationKey": "CHI2024",
+        "entryType": "INPROCEEDINGS",
+        "entryTags":
+        {
+            "AUTHOR": "L. Zhang, A. Stangl, T. Sharma, Y. Tseng, I. Xu, D. Gurari, Y. Wang, L. Findlater",
+            "TITLE": "Designing Accessible Obfuscation Support for Blind Individuals' Visual Privacy Management",
+            "BOOKTITLE": "The ACM CHI Conference on Human Factors in Computing Systems",
+            "ADDITIONAL_INFO": "[Conference paper]",
+            "YEAR": "2024"
+        },
+        "publicationKey": "Blind"
+    },
+    {
+        "citationKey": "CHI2024",
+        "entryType": "INPROCEEDINGS",
+        "entryTags":
+        {
+            "AUTHOR": "Z. Yu, H. Namkung, J. Guo, H. Milner, J. Goldfoot, Y. Wang, V. Sekar",
+            "TITLE": "SEAM-EZ: Simplifying Stateful Analytics through Visual Programming",
+            "BOOKTITLE": "The ACM CHI Conference on Human Factors in Computing Systems",
+            "ADDITIONAL_INFO": "[Conference paper]",
+            "YEAR": "2024"
+        },
+        "publicationKey": "Programming"
+    },
+    {
+        "citationKey": "CHI2024",
+        "entryType": "INPROCEEDINGS",
+        "entryTags":
+        {
+            "AUTHOR": "T. Sharma, V. Nair, H. Wang, Y. Wang, D. Song",
+            "TITLE": "``I Can't Believe It's Not Custodial!'': Usable Trustless Decentralized Key Management",
+            "BOOKTITLE": "The ACM CHI Conference on Human Factors in Computing Systems",
+            "ADDITIONAL_INFO": "[Conference paper]",
+            "YEAR": "2024"
+        },
+        "publicationKey": "Decentralized"
+    },
+    {
+        "citationKey": "CHI2024",
+        "entryType": "INPROCEEDINGS",
+        "entryTags":
+        {
+            "AUTHOR": "Y. Yu, T. Sharma, S. Das, Y. Wang",
+            "TITLE": "``Don't put all your eggs in one basket'': How Cryptocurrency Users Choose and Secure Their Wallets",
+            "BOOKTITLE": "The ACM CHI Conference on Human Factors in Computing Systems",
+            "ADDITIONAL_INFO": "[Conference paper]",
+            "YEAR": "2024"
+        },
+        "publicationKey": "Crypto"
+    },
+    {
+        "citationKey": "CHI2024",
+        "entryType": "INPROCEEDINGS",
+        "entryTags":
+        {
+            "AUTHOR": "Felicia Fang-Yi Tan, Peisen Xu, Ashwin Ram, Wei Zhen Suen, Shengdong Zhao, Yun Huang",
+            "TITLE": "Christophe Hurter. 2024. AudioXtend: Assisted Reality Visual Accompaniments for Audiobook Storytelling During Everyday Routine Tasks",
+            "BOOKTITLE": "The ACM CHI Conference on Human Factors in Computing Systems",
+            "ADDITIONAL_INFO": "[Conference paper]",
+            "YEAR": "2024"
+        },
+        "publicationKey": "Audio"
+    },
+    {
+        "citationKey": "CHI2024",
+        "entryType": "INPROCEEDINGS",
+        "entryTags":
+        {
+            "AUTHOR": "Yiren Liu, Si Chen, Haocong Chen, Mengxia Yu, Xiao Ran, Andrew Mo, Yiliu Tang, and Yun Huang",
+            "TITLE": "CoQuest: Exploring Research Question Co-Creation with an LLM-based Agent",
+            "BOOKTITLE": "The ACM CHI Conference on Human Factors in Computing Systems",
+            "ADDITIONAL_INFO": "[Conference paper]",
+            "YEAR": "2024"
+        },
+        "publicationKey": "LLM"
+    },
+    {
+        "citationKey": "CHI2024",
+        "entryType": "INPROCEEDINGS",
+        "entryTags":
+        {
+            "AUTHOR": "Si Chen, Haocong Cheng, Jason Situ, Desiree Kirst, Saumya Malhotra, Lawrence Angrave, Qi Wang, Yun Huang",
+            "TITLE": "Towards Inclusive Video Commenting: Introducing Signmaku for the Deaf and Hard-of-Hearing",
+            "BOOKTITLE": "The ACM CHI Conference on Human Factors in Computing Systems",
+            "ADDITIONAL_INFO": "[Conference paper]",
+            "YEAR": "2024"
+        },
+        "publicationKey": "DHH"
+    },
+
+	
+   { "citationKey": "CSCW23-3",
+        "entryType": "INPROCEEDINGS",
+        "entryTags": 
+         { "AUTHOR": "Si Chen, Jason Situ, Haocong Cheng, Desirée Kirst, Yun Huang",
+            "TITLE": "MirrorUs: Mirroring Peers' Affective Cues to Promote Learner's Meta-Cognition in Video-based Learning",
+          "BOOKTITLE": "Proceedings of the ACM on Human Computer Interaction (PACM HCI), CSCW",
+          "ADDITIONAL_INFO": "[Journal paper]",
+          "YEAR" : "2023"    
+      },
+    "publicationKey":"learning"},
+    
+    { "citationKey": "DIS23-1",
+        "entryType": "DIS23",
+        "entryTags": 
+         { "AUTHOR": "Si Chen, Desirée Kirst, Qi Wang, Yun Huang",
+            "TITLE": "Exploring Think-aloud Method with Deaf and Hard of Hearing College Students",
+          "BOOKTITLE": "In Proceedings of the 2023 on Designing Interactive Systems Conference (DIS'23)",
+          "ADDITIONAL_INFO": "[Conference paper]",
+          "YEAR" : "2023"    
+      },
+    "publicationKey":"DHH"},
+
+    { "citationKey": "W4A2023",
+        "entryType": "INPROCEEDINGS",
+        "entryTags": 
+         { "AUTHOR": "A. Stangl, E. Sadjo, P. Emami-Naeini, Y. Wang, D. Gurari, L. Findlater",
+           "TITLE": "Blind People's Expectations for Visual Privacy in Visual Assistance Technologies",
+           "BOOKTITLE": "Proceedings of the International Web for All Conference (W4A2023)",
+    	   "YEAR" : "2023"
+     },
+     "publicationKey":"privacy"},
+
+    { "citationKey": "IDC2023",
+        "entryType": "INPROCEEDINGS",
+        "entryTags": 
+         { "AUTHOR": "M. Ashraf, G. Patterson, Z. Kilhoffer, X. Han, N. Brady, A. Rahn, N. Atluri, V. Oliver, Y. Huang, Y. Wang, P. Kim, T. Yeh",
+            "TITLE": "Using fNIRS To Understand Adults' Empathy for Children in AI and Cybersecurity Scenarios",
+          "BOOKTITLE": "Proceedings of the ACM Interaction Design and Children Conference (IDC2023)",
+          "ADDITIONAL_INFO": "[Conference paper]",
+          "YEAR" : "2023"    
+      },
+    "publicationKey":"security"}, 
+
+    { "citationKey": "SP20233",
+        "entryType": "INPROCEEDINGS",
+        "entryTags": 
+         { "AUTHOR": "H.P. Lee, J. Logas, S. Yang, Z. Li, N. Barbosa, Y. Wang, S. Das",
+            "TITLE": "When and Why Do People Want Ad Targeting Explanations? Evidence from a Four-Week, Mixed-Methods Field Study",
+          "BOOKTITLE": "To appear in the IEEE Symposium on Security and Privacy (S&P2023)",
+          "ADDITIONAL_INFO": "[Conference paper]",
+          "YEAR" : "2023"    
+      },
+    "publicationKey":"security"},
+
+    { "citationKey": "SP20233",
+        "entryType": "INPROCEEDINGS",
+        "entryTags": 
+         { "AUTHOR": "Y. Yu, S. Ashok, S. Kaushik, Y. Wang, G. Wang",
+            "TITLE": "Design and Evaluation of Inclusive Email Security Indicators for People with Visual Impairments",
+          "BOOKTITLE": "To appear in the IEEE Symposium on Security and Privacy (S&P2023)",
+          "ADDITIONAL_INFO": "[Conference paper]",
+          "YEAR" : "2023"    
+      },
+    "publicationKey":"security"},
+
+    { "citationKey": "SP20233",
+        "entryType": "INPROCEEDINGS",
+        "entryTags": 
+         { "AUTHOR": "Z. Kilhoffer, Z. Zhou, F. Wang, F. Tamton, Y. Huang, P. Kim, Tom Yeh, Y. Wang",
+            "TITLE": "``How technical do you get? I'm an English teacher'': Teaching and Learning Cybersecurity and AI Ethics in High School",
+          "BOOKTITLE": "To appear in the IEEE Symposium on Security and Privacy (S&P2023)",
+          "ADDITIONAL_INFO": "[Conference paper]",
+          "YEAR" : "2023"    
+      },
+    "publicationKey":"privacy"},
+
+	{ "citationKey": "CHI2023",
+	    "entryType": "INPROCEEDINGS",
+	    "entryTags": 
+	     { "AUTHOR": "T. Sharma, S. Kaushik, Y. Yu, I. Ahmed, Y. Wang",
+   			"TITLE": "User Perceptions and Experiences of Targeted Ads on Social Media Platforms: Learning from Bangladesh and India",
+ 			"BOOKTITLE": "The ACM CHI Conference on Human Factors in Computing Systems",
+ 			"ADDITIONAL_INFO": "[Conference paper]",
+ 			"YEAR" : "2023"    
+ 		},
+ 		
+	"publicationKey":"ads"},
+
+	{ "citationKey": "CHI2023",
+	    "entryType": "INPROCEEDINGS",
+	    "entryTags": 
+	     { "AUTHOR": "T. Sharma, A. Stangl, L. Zhang, Y. Tseng, I. Xu, L. Findlater, D. Gurari, Y. Wang",
+   			"TITLE": "Disability-First Design and Creation of A Dataset Showing Private Visual Information Collected With People Who Are Blind",
+ 			"BOOKTITLE": "The ACM CHI Conference on Human Factors in Computing Systems",
+ 			"ADDITIONAL_INFO": "[Conference paper]",
+ 			"YEAR" : "2023"    
+ 		},
+ 		
+	"publicationKey":"privacy"},
+
+	{ "citationKey": "SOUPS2023-3",
+	    "entryType": "INPROCEEDINGS",
+	    "entryTags": 
+	     { "AUTHOR": "S. Kaushik, N. Barbosa, Y. Yu, T. Sharma, Z. Kilhoffer, J. Seo, S. Das, Y. Wang",
+   			"TITLE": "GuardLens: Supporting Safer Online Browsing for People with Visual Impairments", 
+ 			"BOOKTITLE": "Proceedings of the Symposium on Usable Privacy and Security (SOUPS)",
+ 			"ADDITIONAL_INFO": "[Conference paper]",
+ 			"YEAR" : "2023"    
+ 		},
+	"publicationKey":"ai"},
+
+	{ "citationKey": "SOUPS2023-2",
+	    "entryType": "INPROCEEDINGS",
+	    "entryTags": 
+	     { "AUTHOR": "Z. Zhang, S. Kaushik, J. Seo, H. Yuan, S. Das, L. Findlater, D. Gurari, A. Stangl, Y. Wang",
+   			"TITLE": "ImageAlly: A Human-AI Hybrid Approach to Support Blind People in Detecting and Redacting Private Image Content", 
+ 			"BOOKTITLE": "Proceedings of the Symposium on Usable Privacy and Security (SOUPS)",
+ 			"ADDITIONAL_INFO": "[Conference paper]",
+ 			"YEAR" : "2023"    
+ 		},
+	"publicationKey":"ai"},
+
+	{ "citationKey": "SOUPS2023-1",
+	    "entryType": "INPROCEEDINGS",
+	    "entryTags": 
+	     { "AUTHOR": "Z. Zhou, T. Sharma, L. Emano, S. Das, Y. Wang",
+   			"TITLE": "Iterative Design of An Accessible Crypto Wallet for Blind Users", 
+ 			"BOOKTITLE": "Proceedings of the Symposium on Usable Privacy and Security (SOUPS)",
+ 			"ADDITIONAL_INFO": "[Conference paper]",
+ 			"YEAR" : "2023"    
+ 		},
+	"publicationKey":"ai"},
+
+	{ "citationKey": "USENIX2023",
+	    "entryType": "INPROCEEDINGS",
+	    "entryTags": 
+	     { "AUTHOR": "T. Sharma, Z. Zhou, A. Miller, Y. Wang",
+   			"TITLE": "A Mixed-Methods Study of Security Practices of Smart Contract Developers",
+ 			"BOOKTITLE": "Proceedings of the 2023 USENIX Security Symposium",
+ 			"ADDITIONAL_INFO": "[Conference paper]",
+ 			"YEAR" : "2023"    
+ 		},
+	"publicationKey":"security"},
+
+   { "citationKey": "J25",
+        "entryType": "CSCW232",
+        "entryTags": 
+         { "AUTHOR": "Yiren Liu, Ryan Mayfield, and Yun Huang ",
+            "TITLE": "Discovering the Hidden Facts of User-Dispatcher Interactions via Text-based Reporting Systems for Community Safety",
+          "BOOKTITLE": "Proceedings of the ACM on Human Computer Interaction (PACM HCI), CSCW",
+          "ADDITIONAL_INFO": "[Journal paper]",
+          "YEAR" : "2023"    
+      },
+    "publicationKey":"safety"},
+
+
+   { "citationKey": "J24",
+        "entryType": "CSCW231",
+        "entryTags": 
+         { "AUTHOR": "Zheng Qingxiao, Shengyang Xu, Lingqing Wang, Yiliu Tang, Rohan Salvi, Guo Freeman, and Yun Huang",
+            "TITLE": "Understanding Safety Risks and Safety Design in Social VR Environments",
+          "BOOKTITLE": "Proceedings of the ACM on Human Computer Interaction (PACM HCI), CSCW",
+          "ADDITIONAL_INFO": "[Journal paper]",
+          "YEAR" : "2023"    
+      },
+    "publicationKey":"safety"},
+
+
+    { "citationKey": "SP20233",
+        "entryType": "INPROCEEDINGS",
+        "entryTags": 
+         { "AUTHOR": "H.P. Lee, J. Logas, S. Yang, Z. Li, N. Barbosa, Y. Wang, S. Das",
+            "TITLE": "When and Why Do People Want Ad Targeting Explanations? Evidence from a Four-Week, Mixed-Methods Field Study",
+          "BOOKTITLE": "To appear in the IEEE Symposium on Security and Privacy (S&P2023)",
+          "ADDITIONAL_INFO": "[Conference paper]",
+          "YEAR" : "2023"    
+      },
+    "publicationKey":"privacy"},
+
+    { "citationKey": "SP20232",
+        "entryType": "INPROCEEDINGS",
+        "entryTags": 
+         { "AUTHOR": "Y. Yu, S. Ashok, S. Kaushik, Y. Wang, G. Wang",
+            "TITLE": "`Design and Evaluation of Inclusive Email Security Indicators for People with Visual Impairments",
+          "BOOKTITLE": "To appear in the IEEE Symposium on Security and Privacy (S&P2023)",
+          "ADDITIONAL_INFO": "[Conference paper]",
+          "YEAR" : "2023"    
+      },
+    "publicationKey":"privacy"},
+
+    { "citationKey": "SP20231",
+        "entryType": "INPROCEEDINGS",
+        "entryTags": 
+         { "AUTHOR": "Z. Kilhoffer, Z. Zhou, F. Wang, F. Tamton, Y. Huang, P. Kim, Tom Yeh, Y. Wang",
+            "TITLE": "`How technical do you get? I'm an English teacher'': Teaching and Learning Cybersecurity and AI Ethics in High School",
+          "BOOKTITLE": "To appear in the IEEE Symposium on Security and Privacy (S&P2023)",
+          "ADDITIONAL_INFO": "[Conference paper]",
+          "YEAR" : "2023"    
+      },
+    "publicationKey":"privacy"},
+    
+
+
+    { "citationKey": "SP20233",
+        "entryType": "INPROCEEDINGS",
+        "entryTags": 
+         { "AUTHOR": "T. Sharma, Z. Zhou, Y. Huang, Y. Wang",
+            "TITLE": "It's A Blessing and A Curse: Unpacking Creators' Practices with Non-Fungible Tokens (NFTs) and Their Communities",
+          "BOOKTITLE": "To appear in Crypto Economics Security Conference (CESC2022)",
+          "ADDITIONAL_INFO": "[Conference paper]",
+          "YEAR" : "2022"    
+      },
+    "publicationKey":"privacy"},
+
+   { "citationKey": "J23",
+        "entryType": "CSCW23",
+        "entryTags": 
+         { "AUTHOR": "Si Chen, Xinyue Chen, Yun Huang, Zhicong Lu",
+            "TITLE": "'My Culture, My People, My Hometown' Chinese Ethnic Minorities Seeking Cultural Sustainability by Video Blogging",
+          "BOOKTITLE": "Proceedings of the ACM on Human Computer Interaction (PACM HCI), CSCW",
+          "ADDITIONAL_INFO": "[Journal paper]",
+          "YEAR" : "2023"    
+      },
+    "publicationKey":"chatbot"},
+
+
+
+    { "citationKey": "C36",
+        "entryType": "DIS22",
+        "entryTags": 
+         { "AUTHOR": "Si Chen, Yixin Liu, Risheng Lu, Yi-Chieh Lee, Yuqian Zhou, Yun Huang",
+            "TITLE": "`Mirror, Mirror, on the Wall' - Promoting Learners' Self-Regulated Learning using Affective States Recognition via Facial Movements",
+          "BOOKTITLE": "In Proceedings of the 2022 on Designing Interactive Systems Conference (DIS'22)",
+          "ADDITIONAL_INFO": "[Conference paper]",
+          "YEAR" : "2022"    
+      },
+    "publicationKey":"AI"},
+
+
+    { "citationKey": "C35",
+        "entryType": "group2022",
+        "entryTags": 
+         { "AUTHOR": "Abhinav Choudhry, Jingda Han, Xiaoyu Xu, Yun Huang",
+            "TITLE": "I felt a little crazy following a ‘doll’: Investigating How Virtual Influencers Garner Real Influence",
+          "BOOKTITLE": "ACM International Conference on Supporting Group Work (GROUP)",
+          "ADDITIONAL_INFO": "[Conference paper]",
+          "YEAR" : "2022"    
+      },
+    "publicationKey":"social"},
+
+
+    { "citationKey": "C34",
+        "entryType": "asee2021",
+        "entryTags": 
+         { "AUTHOR": "Zhilin Zhang, Lawrence Angrave, Bhavya, Ruihua Sui, Rob Kooper, Chirantan Mahipal, Yun Huang ",
+            "TITLE": "How Students Search Video Captions to Learn: An Analysis of Search Terms and Behavioral Timing Data",
+          "BOOKTITLE": "ASEE Virtual Annual Conference Content Access",
+          "ADDITIONAL_INFO": "[Conference paper]",
+          "YEAR" : "2022"    
+      },
+    "publicationKey":"learning"},
+
+
+    { "citationKey": "J22",
+        "entryType": "Affective22",
+        "entryTags": 
+         { "AUTHOR": "Jiaxiong Hu, Yun Huang, Xiaozhu Hu, Yingqing Xu",
+            "TITLE": "The Acoustically Emotion-aware Conversational Agent with Speech Emotion Recognition and Empathetic Responses",
+          "BOOKTITLE": "IEEE Transactions on Affective Computing",
+          "ADDITIONAL_INFO": "[Journal paper]",
+          "YEAR" : "2022"    
+      },
+    "publicationKey":"chatbot"},
+
+    { "citationKey": "J21",
+        "entryType": "ETRD2022",
+        "entryTags": 
+         { "AUTHOR": "Bhavya, Si Chen, Zhilin Zhang, Wenting Li, Chengxiang Zhai, Lawrence Angrave, Yun Huang ",
+            "TITLE": "Exploring Collaborative Caption Editing to Augment Video-based Learning",
+          "BOOKTITLE": "Educational Technology Research and Development",
+          "ADDITIONAL_INFO": "[Journal paper]",
+          "YEAR" : "2022"    
+      },
+    "publicationKey":"accessible"},
+
+		{ "citationKey": "TACCESS2022",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "N. Barbosa, J. Hayes, S. Kaushik, Y. Wang",
+       			"TITLE": "Every Website Is A Puzzle!: Facilitating Access to Common Website Features for People with Visual Impairments",
+     			"BOOKTITLE": "ACM Transactions on Accessible Computing (TACCESS)",
+     			"ADDITIONAL_INFO": "[Conference paper]",
+     			"YEAR" : "2022"    
+ 			},
+		"publicationKey":"accessible"},
+		
+		{ "citationKey": "CHI2022",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Qingxiao Zheng, Yiliu Tang, Yiren Liu, Weizi Liu, and Yun Huang (2022)",
+       			"TITLE": "UX Research on Conversational Human-AI Interaction: A Literature Review of the ACM Digital Library",
+     			"BOOKTITLE": "The ACM CHI Conference on Human Factors in Computing Systems",
+     			"ADDITIONAL_INFO": "[Conference paper]",
+     			"YEAR" : "2022"    
+ 			},
+ 			
+		"publicationKey":"ai"},
+		
+		{ "citationKey": "Springer2022",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Y. Wang, C. Price",
+       			"TITLE": "In Knijnenburg et al. eds.: Modern Socio-Technical Perspectives on Privacy",
+     			"BOOKTITLE": "Springer (2022). p. 293-313",
+     			"ADDITIONAL_INFO": "[Journal paper]",
+     			"YEAR" : "2022"    
+ 			},
+		"publicationKey":"privacy"},
+    
+		{ "citationKey": "USENIX2022",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Jaron Mink, Licheng Luo, Natã M. Barbosa, Olivia Figueira, Yang Wang, Gang Wang",
+       			"TITLE": "DeepPhish: Understanding User Trust Towards Artificially Generated Profiles in Online Social Networks",
+     			"BOOKTITLE": "Proceedings of the 2022 USENIX Security Symposium",
+     			"ADDITIONAL_INFO": "[Conference paper]",
+     			"YEAR" : "2022"    
+ 			},
+		"publicationKey":"security"},
+		
+		{ "citationKey": "UbiComp2021",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Natã Barbosa, Gang Wang, Blase Ur, Yang Wang",
+       			"TITLE": "Who Am I? A Design Probe Exploring Real-Time Transparency About Online and Offline User Profiling Underlying Targeted Ads",
+     			"BOOKTITLE": "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT). Oral presentation at UbiComp2021",
+     			"ADDITIONAL_INFO": "[Journal paper]",
+     			"YEAR" : "2021"    
+ 			},
+		"publicationKey":"privacy"},
+
+		{ "citationKey": "USENIX2021",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Hang Hu, Steve T.K. Jan, Yang Wang, Gang Wang",
+       			"TITLE": "Assessing Browser-Level Defense against IDN-Based Phishing",
+     			"BOOKTITLE": "Proceedings of the 2021 USENIX Security Symposium",
+     			"ADDITIONAL_INFO": "[Conference paper]",
+     			"YEAR" : "2021"    
+ 			},
+		"publicationKey":"security"},
+
+		{ "citationKey": "CSCW2021-3",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Qingxiao Zheng, Daniela M Markazi, Yiliu Tang, Yun Huang",
+       			"TITLE": "`PocketBot is like a knock-on-the-door!': Designing a Chatbot for Supporting Long Distance Relationships",
+     			"BOOKTITLE": "Proceedings of the 2021 ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW)",
+     			"ADDITIONAL_INFO": "[Journal paper]",
+     			"YEAR" : "2021"    
+ 			},
+		"publicationKey":"ai"},
+
+		{ "citationKey": "CSCW2021-4",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Chi-Hsien Yen, Haocong Cheng, Grace Yu-Chun Yen, Brain P Bailey, Yun Huang",
+       			"TITLE": "Narratives + Diagrams: An Integrated Approach for Externalizing and Sharing People's Causal Beliefs",
+     			"BOOKTITLE": "Proceedings of the 2021 ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW)",
+     			"ADDITIONAL_INFO": "[Journal paper]",
+     			"YEAR" : "2021"    
+ 			},
+		"publicationKey":"ai"},
+
+
+		{ "citationKey": "SOUPS2021-1",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Smirity Kaushik, Yaxing Yao, Pierre Dewitte, Yang Wang",
+       			"TITLE": "`How I Know For Sure': People's Perspectives on Solely Automated Decision-Making (SADM)", 
+     			"BOOKTITLE": "Proceedings of the Symposium on Usable Privacy and Security (SOUPS), <b><font color=#FFA500'>IAPP SOUPS Privacy Award</font></b>",
+     			"ADDITIONAL_INFO": "[Conference paper]",
+     			"YEAR" : "2021"    
+ 			},
+		"publicationKey":"ai"},
+
+
+		{ "citationKey": "SOUPS2021-2",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Zhuohao Zhang, Zhilin Zhang, Haolin Yuan, Natã Barbosa, Sauvik Das, Yang Wang",
+       			"TITLE": "WebAlly: Making Visual Task-based CAPTCHAs Transferable for People with Visual Impairments",
+     			"BOOKTITLE": "Proceedings of the Symposium on Usable Privacy and Security (SOUPS)",
+     			"ADDITIONAL_INFO": "[Conference paper]",
+     			"YEAR" : "2021"    
+ 			},
+		"publicationKey":"security"},
+
+
+
+		{ "citationKey": "CSCW2021-2",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Yi-Chieh Lee, Naomi Yamashita, Yun Huang",
+       			"TITLE": "Exploring the Effects of Incorporating Human Experts to Deliver Journaling Guidance through a Chatbot",
+     			"BOOKTITLE": "Proceedings of the 2021 ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW)",
+     			"ADDITIONAL_INFO": "[Journal paper]",
+     			"YEAR" : "2021"    
+ 			},
+		"publicationKey":"ai"},
+
+
+		{ "citationKey": "CSCW2021-1",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Shufan Ming, Ryan Mayfield, Haocong Cheng, Ke-Rou Wang, Yun Huang",
+       			"TITLE": "Examining Interactions Between Community Members and University Safety Organizations through Community-Sourced Risk Systems",
+     			"BOOKTITLE": "Proceedings of the 2021 ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW)",
+     			"ADDITIONAL_INFO": "[Journal paper]",
+     			"YEAR" : "2021"    
+ 			},
+		"publicationKey":"safety"},
+
+
+		{ "citationKey": "CHI2021-1",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Yixin Chen, Ke-Rou Wang, Weikai Xu, Yun Huang",
+       			"TITLE": "Exploring Commenting Behaviors in the COVID-19 Super-Topic on Weibo",
+     			"BOOKTITLE": "CHI Late Breaking Work",
+     			"ADDITIONAL_INFO": "[WIP paper]",
+     			"YEAR" : "2021"    
+ 			},
+		"publicationKey":"social media"},
+
+
+		{ "citationKey": "CHI2021-2",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Jiaxiong Hu, Yun Huang, Xiaozhu Hu, Yingqing Xu",
+       			"TITLE": "Enhancing the Perceived Emotional Intelligence of Conversational Agents through Acoustic Cues",
+     			"BOOKTITLE": "CHI Late Breaking Work",
+     			"ADDITIONAL_INFO": "[WIP paper]",
+     			"YEAR" : "2021"    
+ 			},
+		"publicationKey":"chatbot"},
+
+		{ "citationKey": "CHI2021-3",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Si Chen, Dennis Wang, Yun Huang",
+       			"TITLE": "Exploring the Complementary Features of Audio and Text Notes for Video-based Learning in Mobile Settings",
+     			"BOOKTITLE": "CHI Late Breaking Work",
+     			"ADDITIONAL_INFO": "[WIP paper]",
+     			"YEAR" : "2021"    
+ 			},
+		"publicationKey":"learning"},
+
+
+
+		{ "citationKey": "CSCW2020-1",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Xinyue Chen, Si Chen, Xu Wang, Yun Huang",
+       			"TITLE": "`I was afraid, but now I enjoy being a streamer!’: Understanding the Challenges and Prospects of Using Live Video Streaming for Online Education",
+     			"BOOKTITLE": "Proceedings of the 2020 ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW),  <b><font color=#FFA500'>Best Paper Honorable Mention</font></b>",
+     			"ADDITIONAL_INFO": "[Journal paper]",
+     			"YEAR" : "2020"    
+ 			},
+		"publicationKey":"learning"},
+
+
+		{ "citationKey": "CHI2020-1",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Yi-Chieh Lee, Naomi Yamashita, Yun Huang, Wai Fu",
+       			"TITLE": "`I Hear You, I Feel You': Encouraging Deep Self-disclosure through a Chatbot",
+     			"BOOKTITLE": "Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems",
+     			"ADDITIONAL_INFO": "[Conference paper]",
+     			"YEAR" : "2020"    
+ 			},
+		"publicationKey":"ai"},
+
+		{ "citationKey": "CHI2020-2",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Yunpeng Song, Yun Huang, Zhongmin Cai, Jason I. Hong",
+       			"TITLE": "I'm All Eyes and Ears: Exploring Effective Locator for Privacy Awareness in IoT Scenarios",
+     			"BOOKTITLE": "Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems",
+     			"ADDITIONAL_INFO": "[Conference paper]",
+     			"YEAR" : "2020"    
+ 			},
+		"publicationKey":"iot"},
+
+		{ "citationKey": "SOUPS2020",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Natã Barbosa, Zhuohao Zhang, Yang Wang",
+       			"TITLE": "Do Privacy and Security Matter to Everyone? Quantifying and Clustering User-Centric Considerations About Smart Home Device Adoption",
+     			"BOOKTITLE": "Proceedings of the Symposium on Usable Privacy and Security (SOUPS)",
+     			"ADDITIONAL_INFO": "[Conference paper]",
+     			"YEAR" : "2020"    
+ 			},
+		"publicationKey":"iot"},
+
+		{ "citationKey": "WWW2020",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Natã Barbosa, Emily Sun, Judd Antin, Paolo Parigi",
+       			"TITLE": "Designing for Trust: A Behavioral Framework for Sharing Economy Platforms",
+     			"BOOKTITLE": "Proceedings of the 2020 Web Conference",
+     			"ADDITIONAL_INFO": "[Conference paper]",
+     			"YEAR" : "2020"    
+ 			},
+		"publicationKey":"trust"},
+
+		{ "citationKey": "DigiGov2020",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Qunfang Wu, Yun Huang",
+       			"TITLE": "Examining Police Agencies Dialogic Accounting Practices in Facebook Conversations",
+     			"BOOKTITLE": "Digital Government: Research and Practice",
+     			"ADDITIONAL_INFO": "[Journal paper]",
+     			"YEAR" : "2020"    
+ 			},
+		"publicationKey":"crowd"},
+
+		{ "citationKey": "CHI2020W-1",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Si Chen, Haocong Cheng, Yun Huang",
+       			"TITLE": "Who Is Changing Your Question on a Social Q&A Website?",
+     			"BOOKTITLE": " CHI Late Breaking Work",
+     			"ADDITIONAL_INFO": "[WIP paper]",
+     			"YEAR" : "2020"    
+ 			},
+		"publicationKey":"social"},
+
+
+		     { "citationKey": "CHI2020W-2",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Yi-Chieh Lee, Naomi Yamashita, Yun Huang",
+       			"TITLE": "Transferring Your Trust in a Chatbot to a Mental Health Professional",
+     			"BOOKTITLE": " CHI workshop Technology Ecosystems: Rethinking Resources for Mental Health",
+     			"ADDITIONAL_INFO": "[Workshop paper]",
+     			"YEAR" : "2020"    
+ 			},
+		"publicationKey":"AI"},
+	
+		{ "citationKey": "soups2019",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Jordan Hayes, Smirity Kaushik, Charlotte Price, Yang Wang",
+       			"TITLE": "Cooperative Privacy and Security: Learning from People with Visual Impairments and Their Allies",
+     			"BOOKTITLE": "Proceedings of the Symposium on Usable Privacy and Security (SOUPS), <b><font color=#FFA500'>IAPP SOUPS Privacy Award</font></b>",
+     			"ADDITIONAL_INFO": "[Conference paper]",
+     			"YEAR" : "2019"    
+ 			},
+		"publicationKey":"privacy"},
+
+		{ "citationKey": "cscw2019-bystander",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Yaxing Yao, Oriana McDonough, Justin Basdeo, Yang Wang",
+       			"TITLE": "Privacy Perceptions and Designs of Bystanders in Smart Homes",
+     			"BOOKTITLE": "Proceedings of the ACM (PACM): Human-Computer Interaction: Computer-Supported Cooperative Work and Social Computing (CSCW), <b><font color=#FFA500'>Best Paper Honorable Mention</font></b>",
+     			"ADDITIONAL_INFO": "[Journal paper] ",
+     			"YEAR" : "2019"    
+ 			},
+		"publicationKey":"iot"},
+
+		{ "citationKey": "pets2019",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Natã Barbosa, Joon Park, Yaxing Yao, Yang Wang",
+       			"TITLE": "`What if?' Predicting Individual Users' Smart Home Privacy Preferences and Their Changes",
+     			"BOOKTITLE": "Proceedings on Privacy Enhancing Technologies (PoPETS)",
+     			"ADDITIONAL_INFO": "[Journal paper] ",
+     			"YEAR" : "2019"    
+ 			},
+		"publicationKey":"iot"},
+	 
+		{ "citationKey": "cscw2019location",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Yun Huang, Yisi Sang, Qunfang Wu, Yaxing Yao",
+       			"TITLE": "Higher Education Check-Ins: Exploring the User Experience of Hybrid Location Sensing",
+     			"BOOKTITLE": "Proceedings of the ACM (PACM): Human-Computer Interaction: Computer-Supported Cooperative Work and Social Computing (CSCW)",
+     			"ADDITIONAL_INFO": "[Journal paper] ",
+     			"YEAR" : "2019"    
+ 			},
+		"publicationKey":"crowd"},
+
+		{ "citationKey": "jub-2019",
+        "entryType": "INPROCEEDINGS",
+        "entryTags": 
+         { "AUTHOR": "Steinfeld, A., Bloomfield, L., Amick, S. Huang, Y., Odom, W., Yang, Q., Zimmerman, J.",
+            "TITLE": "Localized mobile information increases access to transit",
+          "BOOKTITLE": "Journal of Urban Technology",
+          "ADDITIONAL_INFO": "Journal paper",
+          "YEAR" : "2019"    
+      },
+    "publicationKey":"learning"},
+
+		{ "citationKey": "sc-2019",
+        "entryType": "INPROCEEDINGS",
+        "entryTags": 
+         { "AUTHOR": "Qunfang Wu, Yisi Sang, Yun Huang",
+            "TITLE": "Danmaku: A New Paradigm of Social Interaction via Online Videos",
+          "BOOKTITLE": "ACM Transactions on Social Computing",
+          "ADDITIONAL_INFO": "Journal paper",
+          "YEAR" : "2019"    
+      },
+    "publicationKey":"learning"},
+
+		{ "citationKey": "bjsp2019",
+        "entryType": "INPROCEEDINGS",
+        "entryTags": 
+         { "AUTHOR": "Ying Tang, Yun Huang",
+            "TITLE": "Contextualizing the Selection of Emotion Regulation Strategies in Daily Life",
+          "BOOKTITLE": "British Journal of Social Psychology",
+          "ADDITIONAL_INFO": "Journal paper",
+          "YEAR" : "2019"    
+      },
+    "publicationKey":"emotion"},
+
+		{ "citationKey": "chi2019-1",
+        "entryType": "INPROCEEDINGS",
+        "entryTags": 
+         { "AUTHOR": "Natã Barbosa, Monchu Chen",
+            "TITLE": "Rehumanized Crowdsourcing: A Labeling Framework Addressing Bias and Ethics in Machine Learning",
+          "BOOKTITLE": "Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems",
+          "ADDITIONAL_INFO": "Conference paper",
+          "YEAR" : "2019"    
+      },
+    "publicationKey":"crowd"},
+
+		{ "citationKey": "chi2019-2",
+        "entryType": "INPROCEEDINGS",
+        "entryTags": 
+         { "AUTHOR": "Yaxing Yao, Justin Reed Basdeo, Smirity Kaushik, Yang Wang",
+            "TITLE": "Defending My Castle: A Co-Design Study of Privacy Mechanisms for Smart Homes",
+          "BOOKTITLE": "Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems",
+          "ADDITIONAL_INFO": "Conference paper",
+          "YEAR" : "2019"    
+      },
+    "publicationKey":"iot"},
+
+    		{ "citationKey": "hicss2019",
+        "entryType": "INPROCEEDINGS",
+        "entryTags": 
+         { "AUTHOR": "Yaxing Yao, Yun Huang, Yang Wang",
+            "TITLE": "Unpacking Peoples Understandings of Bluetooth Beacon Systems - A Location-Based IoT Technology",
+          "BOOKTITLE": "Proceedings of the 52nd Hawaii International Conference on System Sciences (HICSS), <b><font color=#FFA500'>Best Paper Nomination</font></b>",
+          "ADDITIONAL_INFO": "Conference paper",
+          "YEAR" : "2019"    
+      },
+    "publicationKey":"iot"},
+
+    { "citationKey": "CSCW2019W-1",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Dedema, Yun Huang, Pengyi Zhang",
+       			"TITLE": "Understanding Negative Experiences of Didi Drivers as On-demand Workers in Ridesharing",
+     			"BOOKTITLE": "Workshop on The Future of Work(places): Creating a Sense of Place for On-Demand Work",
+     			"ADDITIONAL_INFO": "[Workshop paper]",
+     			"YEAR" : "2019"    
+ 			},
+		"publicationKey":"crowdsourcing"},
+
+     { "citationKey": "CSCW2019W-2",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Yi-Chieh Lee, Naomi Yamashita, Yun Huang",
+       			"TITLE": "Self-Disclosure in Chatbot AI Interaction: Ethical Concerns",
+     			"BOOKTITLE": "Workshop on Good Systems: Ethical AI for CSCW",
+     			"ADDITIONAL_INFO": "[Workshop paper]",
+     			"YEAR" : "2019"    
+ 			},
+		"publicationKey":"AI"},
+
+
+
+
+		
+    { "citationKey": "ic2018",
+        "entryType": "INPROCEEDINGS",
+        "entryTags": 
+         { "AUTHOR": "Yun Huang, Qunfang Wu",
+            "TITLE": "Understanding Interactions Between Municipal Police Departments and the Public on Twitter",
+          "BOOKTITLE": "Proceedings of iConference, <b><font color=#FFA500'>Lee Dirks Best Paper Award</font></b>",
+          "ADDITIONAL_INFO": "Conference paper",
+          "YEAR" : "2018"    
+      },
+    "publicationKey":"crowd"},
+
+    { "citationKey": "transport2018",
+        "entryType": "INPROCEEDINGS",
+        "entryTags": 
+         { "AUTHOR": "Xidong Pi, Zhen Qian, Aaron Steinfeld, Yun Huang",
+            "TITLE": "Understanding Human Perception of Bus Fullness: An Empirical Study of Crowdsourced Fullness Ratings and Automatic Passenger Counter Data",
+          "BOOKTITLE": "Transportation Research Record: Journal of the Transportation Research Board",
+          "ADDITIONAL_INFO": "Journal paper",
+          "YEAR" : "2018"    
+      },
+    "publicationKey":"crowd"},
+
+    { "citationKey": "sp2018ip",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Yang Wang",
+       			"TITLE": "Inclusive Security and Privacy",
+     			"BOOKTITLE": "IEEE Security & Privacy",
+     			"ADDITIONAL_INFO": "[Journal paper] ",
+     			"YEAR" : "2018"    
+ 			},
+		"publicationKey":"privacy"},
+
+		{ "citationKey": "ubicomp2018pm",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Corey Jackson, Yang Wang",
+       			"TITLE": "Addressing Privacy Discrepancy through Personalized Notifications",
+     			"BOOKTITLE": "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), oral presentation at UbiComp2018",
+     			"ADDITIONAL_INFO": "[Journal paper] ",
+     			"YEAR" : "2018"    
+ 			},
+		"publicationKey":"privacy"},
+	
+   		 { "citationKey": "cscw2018mturk",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Huichuan Xia, Yang Wang, Yun Huang, Anuj Shah",
+       			"TITLE": "Our privacy needs to be protected at all costs: crowd workers' privacy experiences on Amazon Mechanical Turk",
+     			"BOOKTITLE": "Proceedings of the ACM (PACM): Human-Computer Interaction: Volume 1: Issue 1: Computer-Supported Cooperative Work and Social Computing (CSCW)",
+     			"ADDITIONAL_INFO": "[Journal paper] ",
+     			"YEAR" : "2018"    
+ 			},
+		"publicationKey":"privacy"},
+
+      { "citationKey": "group2018",
+        "entryType": "INPROCEEDINGS",
+        "entryTags": 
+         { "AUTHOR": "Qunfang Wu, Yisi Sang, Shan Zhang, Yun Huang",
+            "TITLE": "Danmaku vs. Forum Comments: Understanding User Participation and Knowledge Sharing in Online Videos",
+          "BOOKTITLE": "Proceedings of the 2018 ACM Conference on Supporting Groupwork (GROUP)",
+          "ADDITIONAL_INFO": "Acceptance Rate: 23.4%",
+          "YEAR" : "2018"    
+      },
+    "publicationKey":"learning"},
+
+
+		{ "citationKey": "ic2018aa",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Bryan Dosono, Jordan Hayes, Yang Wang",
+       			"TITLE": "Towards Accessible Authentication: Learning from People with Visual Impairments",
+     			"BOOKTITLE": "IEEE Internet Computing",
+     			"ADDITIONAL_INFO": "[Journal paper] ",
+     			"YEAR" : "2018"    
+ 			},
+		"publicationKey":"auth"},
+
+
+		{ "citationKey": "chi2018",
+        "entryType": "INPROCEEDINGS",
+        "entryTags": 
+         { "AUTHOR": "Qunfang Wu, Yun Huang",
+            "TITLE": "Examining Q&A of Peer Tutoring Learning via Online Videos",
+          "BOOKTITLE": "Extended Abstracts of the 2018 CHI Conference on Human Factors in Computing Systems",
+          "ADDITIONAL_INFO": "CHI 2018 Late-Breaking Work",
+          "YEAR" : "2018"    
+      },
+    "publicationKey":"learning"},
+
+    { "citationKey": "ubicomp2018",
+        "entryType": "INPROCEEDINGS",
+        "entryTags": 
+         { "AUTHOR": "Yun Huang, Qunfang Wu, Yaxing Yao",
+            "TITLE": "Bluetooth Low Energy (BLE) Beacons Alone Didn't Work!",
+          "BOOKTITLE": "Proceedings of the 2018 ACM International Joint Conference on Pervasive and Ubiquitous Computing and Proceedings of the 2018 ACM International Symposium on Wearable Computers",
+          "ADDITIONAL_INFO": "work-in-progress paper",
+          "YEAR" : "2018"    
+      },
+    "publicationKey":"iot"},
+
+
+		{ "citationKey": "chi2018gdpr",
+		    "entryType": "INPROCEEDINGS",
+		    "entryTags": 
+		     { "AUTHOR": "Smirity Kaushik, Yang Wang",
+       			"TITLE": "Enabling Privacy by Design in GDPR: An Analysis of Industry Tool Support",
+     			"BOOKTITLE": "CHI2018 Workshop on “The General Data Protection Regulation, an opportunity for the HCI Community?",
+     			"ADDITIONAL_INFO": "[Workshop paper] ",
+     			"YEAR" : "2018"    
+ 			},
+		"publicationKey":"privacy"},
+
+
+                { "citationKey": "genomejournal",
+                 "entryType": "INPROCEEDINGS",
+                 "entryTags":
+                 { "AUTHOR": "Y. Huang, A. Shema, H.C. Xia",
+                 "TITLE": " A Proposed Genome of Mobile and Situated Crowdsourcing and Its Design Implications",
+                 "BOOKTITLE": "International Journal of Human-Computer Studies (IJHCS)",
+                 "ADDITIONAL_INFO": "",
+                 "YEAR" : "2016"       
+                 },
+                 "publicationKey":"dps" },
+    
+                    { "citationKey": "safetyjournal",
+                 "entryType": "INPROCEEDINGS",
+                 "entryTags":
+                 { "AUTHOR": "Yun Huang, Corey White, Huichuan Xia, Yang Wang",
+                 "TITLE": "A Computational Cognitive Modeling Approach to Understand and Design Mobile Crowdsourcing for Campus Safety Reporting",
+                 "BOOKTITLE": "International Journal of Human-Computer Studies (IJHCS)",
+                 "ADDITIONAL_INFO": "",
+                 "YEAR" : "2016"       
+                 },
+                 "publicationKey":"dps" },
+                 
+              { "citationKey": "mobilehci2016workshop",
+                 "entryType": "INPROCEEDINGS",
+                 "entryTags":
+                 { "AUTHOR": "A. Shema, Y. Huang",
+                 "TITLE": " Indoor Collocation – Exploring the Ultralocal Context",
+                 "BOOKTITLE": "International Journal of Human-Computer Studies, Interaction Techniques for Mobile Collocation, Accepted as a position paper",
+                 "ADDITIONAL_INFO": "",
+                 "YEAR" : "2016"       
+                 },
+                 "publicationKey":"indoor" },
+    
+            { "citationKey": "ic2s22016",
+                 "entryType": "INPROCEEDINGS",
+                 "entryTags":
+                 { "AUTHOR": "Y. Huang",
+                 "TITLE": "Data-Driven Approaches to Understanding Community Policing on Social Media Platforms",
+                 "BOOKTITLE": "the 2nd Annual International Conference on Computational Social Science",
+                 "ADDITIONAL_INFO": "accepted for an oral presentation",
+                 "YEAR" : "2016"       
+                 },
+                 "publicationKey":"dps" },
+  
+       { "citationKey": "CHI2017video",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Yun Huang, Yifeng Huang, Na Xue, Jeffery Bigham",
+       "TITLE": "Leveraging Complementary Contributions of Different Workers for Efficient Crowdsourcing of Video Captions",
+	   "BOOKTITLE": "Proceedings of the ACM Conference on Human Factors in Computer Systems (CHI 2017)",
+	   "ADDITIONAL_INFO": "[Conference paper] ",
+	   "YEAR" : "2017"
+       
+ },
+"publicationKey":"can"},
+
+    
+{ "citationKey": "cscw2016",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Yang Wang, Huichuan Xia, Yun Huang",
+       "TITLE": "Examining American and Chinese Internet Users’ Contextual Privacy Preferences of Behavioral Advertising",
+       "BOOKTITLE": "the ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW 2016)",
+	   "ADDITIONAL_INFO": "San Francisco",
+	   "YEAR" : "2016"
+ },
+ "publicationKey":"dps"
+},
+
+
+{ "citationKey": "facebookdgo",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Yun Huang, Sen Huo, Yaxing Yao, Niu Chao, Yang Wang, Jennifer Grygiel, Steve Sawyer",
+       "TITLE": "Municipal Police Departments on Facebook: What Are They Posting and Are People Engaging?",
+	   "BOOKTITLE": "the 17th Annual International Conference on Digital Governmental Research (DG.O 2016)",
+	   "ADDITIONAL_INFO": "",
+	   "YEAR" : "2016"
+       
+ },
+ "publicationKey":"dps" },
+
+{ "citationKey": "dpsmodel",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Yun Huang, Corey White, Huichuan Xia, Yang Wang",
+       "TITLE": "Modeling Sharing Decision of Campus Safety Reports and Its Design Implications to Mobile Crowdsourcing for Safety",
+       "BOOKTITLE": "The 17th International Conference on Human-Computer Interaction with Mobile Devices and Services",
+	   "ADDITIONAL_INFO": "August 24th - 27th, 2015 at Copenhagen, Denmark",
+	   "YEAR" : "2015"
+ },
+ "publicationKey":"dps"
+},
+
+{ "citationKey": "CAN",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Y. Huang, B. Dobreski, B. B. Deo, J. Xin, Na. M. Barbosa, Y. Wang, J. P. Bigham",
+       "TITLE": "CAN: Composable Accessibility Infrastructure",
+       "BOOKTITLE": "The 12th Web for All Conference (W4A)",
+	   "ADDITIONAL_INFO": "May 2015 at Florence, Italy",
+	   "YEAR" : "2015"
+ },
+ "publicationKey":"can"},
+
+
+ { "citationKey": "CROWDSOURCING_PS",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Yun Huang",
+       "TITLE": "Opportunities, Challenges, and a Testbed for Designing Crowdsourcing Systems for Public Safety",
+	   "BOOKTITLE": "Collective Intelligence Conference, accepted as a poster paper",
+	   "ADDITIONAL_INFO": "June 2015 at Santa Clara, CA",
+		"YEAR" : "2015"	   
+       
+ },
+"publicationKey":"dps" },
+
+  { "citationKey": "CROWDSOURCING_CS",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "E. Tan, H. Xia, C. Ji, R. V. Joshi and Y. Huang",
+       "TITLE": "Designing a Mobile Crowdsourcing System for Campus Safety",
+	   "BOOKTITLE": "iConference",
+	   "ADDITIONAL_INFO": "2015",
+	   "YEAR" : "2015"
+   },
+"publicationKey":"dps"  },
+
+  { "citationKey": "CROWDSOURCING_TIS",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "A. Tomasic, J. Zimmerman, C. Garrod, Y. Huang, T. Nip and A. Steinfeld",
+       "TITLE": "The Performance of a Crowdsourced Transportation Information Syste",
+	   "BOOKTITLE": "Transportation Research Board 94th Annual Meeting",
+	   "ADDITIONAL_INFO": "2015 (TRB 2015)",
+	   "YEAR" : "2015"
+       
+ },
+"publicationKey":"Tiramisu"  },
+
+  { "citationKey": "EMOTIONMAP",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Yun Huang, Ying Tang and Yang Wang",
+       "TITLE": "Emotion Map: A Mobile Social System for Improving Emotion Awareness and Regulation",
+	   "BOOKTITLE": "The 18th ACM Conference on Computer Supported Cooperative Work and Social Computing (CSCW 2015)",
+	   "ADDITIONAL_INFO": " (CSCW 2015)" ,
+		"YEAR" : "2015"	   
+     },
+    "publicationKey":"emotionmap"  },
+
+    
+    { "citationKey": "cscwhumanlibrary",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Yun Huang, Brian Dobreski, Huichuan Xia",
+       "TITLE": "Human Library: Understanding Experience Sharing as a Participatory Service",
+	   "BOOKTITLE": "Proceedings of the ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW 2017)",
+	   "ADDITIONAL_INFO": "2017",
+	   "YEAR" : "2017"    
+ },
+"publicationKey":"humanlibrary" },
+    
+    { "citationKey": "asist16",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Brian Dobreski, Yun Huang",
+       "TITLE": "The joy of being a book: benefits of participation in the human library",
+	   "BOOKTITLE": "Proceedings of the 79th ASIS&T Annual Meeting. Silver Spring, Maryland: American Society for Information Science and Technology",
+	   "ADDITIONAL_INFO": "2016",
+	   "YEAR" : "2016"    
+ },
+"publicationKey":"humanlibrary" },
+    
+  { "citationKey": "HUMANLIBRARY",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Corey. Jackson, Yun. Huang, Abby. S. Kasowitz-Scheer",
+       "TITLE": "Face-to-Face Matters: Inspirations from the Human Library",
+	   "BOOKTITLE": "Special Issue of the International Journal of Mobile HCI",
+	   "ADDITIONAL_INFO": "2015",
+	   "YEAR" : "2015"
+       
+ },
+"publicationKey":"humanlibrary" },
+
+  { "citationKey": "CRIMEDATA_CS_PS",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Y. Huang, Y. Wang and C. White",
+       "TITLE": "Designing a Mobile System for Public Safety Using Open Crime Data and Crowdsourcing",
+	   "BOOKTITLE": "To be appeared in the The 2014 ACM International Joint Conference on Pervasive and Ubiquitous Computing",
+	   "ADDITIONAL_INFO": "(UbiComp 2014) adjunct proceedings. ",
+	   "YEAR" : "2014"
+       
+ },
+"publicationKey":"" },
+
+  { "citationKey": "FACEBOOK_PRIVACY",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Y. Wang, P. Leon, A. Acquisti, L.F. Cranor, A. Forget, N. Sadeh",
+       "TITLE": "A Field Trial of Privacy Nudges for Facebook",
+	   "BOOKTITLE": "ACM SIGCHI Conference on Human Factors in Computing Systems",
+	   "ADDITIONAL_INFO": "(CHI2014). [Conference paper] ",
+	   "YEAR" : "2014"
+       
+ },
+"publicationKey":"nudge"},
+
+  { "citationKey": "UNIVERSAL_AUTHENTICATION",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Y. Wang",
+       "TITLE": "Universal Authentication: Towards Accessible Authentication for Everyone",
+	   "BOOKTITLE": "SOUPS2014 Workshop on Who are you?! Adventures in Authentication",
+	   "ADDITIONAL_INFO": "(WAY2014). [Workshop paper] ",
+	   "YEAR" : "2014"
+       
+ },
+ "publicationKey":"auth"},
+
+ { "citationKey": "PRIVATE_BROWSING",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "X. Gao, Y. Yang, H. Fu, J. Lindqvist, Y. Wang",
+       "TITLE": "Private Browsing: an Inquiry on Usability and Privacy Protection",
+	   "BOOKTITLE": "Workshop on Privacy in the Electronic Society  ",
+	   "ADDITIONAL_INFO": "(WPES2014). [Workshop paper]",
+	   "YEAR" : "2014"
+       
+ },
+"publicationKey":"" },
+
+  { "citationKey": "KEYBOARD_DRAG_DROP",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "R. Somani, B. B. Deo, J. Xin and Y. Huang",
+       "TITLE": "Building Keyboard Accessible Drag and Drop",
+	   "BOOKTITLE": "The 16th International ACM SIGACCESS Conference on Computers and Accessibility",
+	   "ADDITIONAL_INFO": "(ASSETS 2014), Demo. ",
+	   "YEAR" : "2014"
+       
+ },
+ "publicationKey":"can"},
+
+  { "citationKey": "PRIVACY_CONCERNS_SM_ES",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Y. Huang, Y. Wang and Y. Tang",
+       "TITLE": "Privacy Concerns of Emotion Sharing on Social Media",
+	   "BOOKTITLE": "the Symposium on Usable Privacy and Security (SOUPS 2014)",
+	   "ADDITIONAL_INFO": "accepted as a poster paper and presented in July, 2014.",
+	   "YEAR" : "2014"
+       
+ },
+"publicationKey":"emotionmap" },
+
+  { "citationKey": "QUID_PRO_QUO",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "A. Tomasic, A. Steinfeld, J. Zimmerman, Y. Huang",
+       "TITLE": "The Influence of Quid-Pro-Quo on Time-sensitive Crowdsourcing",
+	   "BOOKTITLE": "The 17th ACM Conference on Computer Supported Cooperative Work and Social Computing (CSCW 2014)",
+	   "ADDITIONAL_INFO": "(CSCW 2014). ",
+	   "YEAR" : "2014"
+       
+ },
+ "publicationKey":"Tiramisu" },
+ 
+ { "citationKey": "E2A2",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Y. Huang, A. Tomasic, Y. An, C. Garrod and A. Steinfeld",
+       "TITLE": "Energy Efficient and Accuracy Aware (E2A2) Location Services via Crowdsourcing",
+	   "BOOKTITLE": "The 9th International Conference on Wireless and Mobile Computing",
+	   "ADDITIONAL_INFO": "Networking and Communications (WiMob) 2013",
+	   "YEAR" : "2013"
+       
+ },
+ "publicationKey":"Tiramisu" },
+ 
+ { "citationKey": "CROWDSOURSING_PA",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Y. Wang, Y. Huang, C. Louis",
+       "TITLE": "Towards A Framework for Privacy-Aware Mobile Crowdsourcing",
+	   "BOOKTITLE": "ASE/IEEE International Conference on Information Privacy, Security, Risk and Trust",
+	   "ADDITIONAL_INFO": "(PASSAT2013). [Conference paper, acceptance rate: 9.6%] ",
+	   "YEAR" : "2013"
+       
+ },
+ "publicationKey":"" },
+ 
+ { "citationKey": "USER_WILLINGNESS",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "P.G. Leon, B. Ur, Y. Wang, M. Sleeper, R. Balebako, R. Shay, L. Bauer, M. Christodorescu, L. F. Cranor",
+       "TITLE": "What Matters to Users? Factors that Affect Users' Willingness to Share Information with Online Advertisers",
+	   "BOOKTITLE": "Symposium on Usable Privacy and Security",
+	   "ADDITIONAL_INFO": "(SOUPS2013). [Conference paper] ",
+	   "YEAR" : "2013"
+       
+ },
+ "publicationKey":"mirror" },
+ 
+ { "citationKey": "FACEBOOK_PRIVACY_SM",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Y. Wang, P. G. Leon, K. Scott, X. Chen, A. Acquisti, L. F. Cranor",
+       "TITLE": "Privacy Nudges for Social Media: An Exploratory Facebook Study",
+	   "BOOKTITLE": "WWW2013 Workshop on Privacy and Security on Online Social Media",
+	   "ADDITIONAL_INFO": "(PSOSM2013). [Workshop paper] ",
+	   "YEAR" : "2013"
+       
+ },
+ "publicationKey":"nudge" },
+ 
+ { "citationKey": "USER_PRIVACY_SM",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "B. Ur, Y. Wang",
+       "TITLE": "A Cross-Cultural Framework for Protecting User Privacy in Social Media ",
+	   "BOOKTITLE": "WWW2013 Workshop on Privacy and Security on Online Social Media",
+	   "ADDITIONAL_INFO": "(PSOSM2013). [Workshop paper] ",
+	   "YEAR" : "2013"
+       
+ },
+ "publicationKey":"nudge" },
+ 
+ { "citationKey": "ONLINE_ADVERTISING_PERCEPTIONS",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "B. Ur, P. G. Leon, L. F. Cranor, R. Shay, Y. Wang",
+       "TITLE": "Smart, Useful, Scary, Creepy: Perceptions of Online Behavioral Advertising",
+	   "BOOKTITLE": "Symposium on Usable Privacy and Security",
+	   "ADDITIONAL_INFO": "(SOUPS2012). [Conference paper, acceptance rate: 25%] ",
+	   "YEAR" : "2012"
+       
+ },
+ "publicationKey":"" },
+ 
+ { "citationKey": "ONLINE_ADVERTISING_USABILITY_2",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "P.G. Leon, B. Ur, R. Shay, Y. Wang, R. Balebako, L.F. Cranor",
+       "TITLE": "'Why Johnny Can't Opt Out': A Usability Evaluation of Tools to Limit Online Behavioral Advertising",
+	   "BOOKTITLE": "International Conference on Human Factors in Computing Systems",
+	   "ADDITIONAL_INFO": "(CHI2012). [Conference paper, acceptance rate: 23%, Best Paper Honorable Mention, awarded top 5% of accepted papers] ",
+	   "YEAR" : "2012"
+       
+ },
+ "publicationKey":"" },
+ 
+ { "citationKey": "FACEBOOK_HUNGARIANS",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "B. Ur, Y. Wang",
+       "TITLE": "Online Social Networks in a Post-Soviet State: How Hungarians Protect and Share on Facebook",
+	   "BOOKTITLE": "iConference2012",
+	   "ADDITIONAL_INFO": "[Conference paper] ",
+	   "YEAR" : "2012"
+       
+ },
+ "publicationKey":"nudge" },
+ 
+ { "citationKey": "UMUAI",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "E. Toch, Y. Wang, L.F. Cranor",
+       "TITLE": " Personalization and Privacy: A Survey of Privacy Risks and Remedies in Personalization-Based Systems To appear in User Modeling and User-Adapted Interaction (UMUAI)",
+	   "BOOKTITLE": "20th Anniversary Special Issue",
+	   "ADDITIONAL_INFO": " 2012. [Journal paper] ",
+	   "YEAR" : "2012"
+       
+ },
+ "publicationKey":"" },
+ 
+  { "citationKey": "TIRAMISU_FIELD_TRIAL",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "J. Zimmerman, A. Tomasic, C. Garrod, D. Yoo, C. Hiruncharoenvate, R. Aziz, N. R. Thiruvengadam, Y. Huang, and A. Steinfeld",
+       "TITLE": "Field trial of Tiramisu: crowd-sourcing bus arrival times to spur co-design",
+	   "BOOKTITLE": "In Proceedings of the 2011 annual conference on Human factors in computing systems",
+	   "ADDITIONAL_INFO": "(CHI '11). ACM, New York, NY, USA, 1677-1686. DOI=10.1145/1978942.1979187 ",
+	   "YEAR" : "2011"
+       
+ },
+ "publicationKey":"Tiramisu" },
+ 
+  { "citationKey": "ACCESS_CONTROL_PD",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Y. Wang, A. Aghasaryan, A. Shrihari, D. Pergament, G. Kamga, S. Betgé-Brezetz",
+       "TITLE": "Intelligent Reactive Access Control for Moving Personal Data ",
+	   "BOOKTITLE": "In Proceedings of the 3rd IEEE International Conference on Information Privacy, Security, Risk and Trust ",
+	   "ADDITIONAL_INFO": "(PASSAT2011). [Conference paper, acceptance rate: 8%] ",
+	   "YEAR" : "2011"
+       
+ },
+ "publicationKey":"" },
+ 
+  { "citationKey": "ONLINE_ADVERTISING_USABILITY_1",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "P.G. Leon, B. Ur, R. Balebako, L.F. Cranor, R. Shay and Y. Wang",
+       "TITLE": "'Why Johnny Can't Opt Out': A Usability Evaluation of Tools to Limit Online Behavioral Advertising ",
+	   "BOOKTITLE": "CyLab Technical Report",
+	   "ADDITIONAL_INFO": "CMU-CyLab-11-017",
+	   "YEAR" : "2011"
+       
+ },
+ "publicationKey":"" },
+ 
+  { "citationKey": "FACEBOOK_REGRETS",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Y. Wang, S. Komanduri, P.G. Leon, G. Norcie, A. Acquisti, L.F. Cranor",
+       "TITLE": "'I regretted the minute I pressed share': A Qualitative Study of Regrets on Facebook",
+	   "BOOKTITLE": "In Proceedings of the 7th Symposium on Usable Privacy and Security ",
+	   "ADDITIONAL_INFO": "(SOUPS2011). [Conference paper, acceptance rate: 33%]",
+	   "YEAR" : "2011"
+       
+ },
+ "publicationKey":"nudge" },
+ 
+  { "citationKey": "PRIVACY_CONCERNS_SN",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Y. Wang, G. Norcie, L.F. Cranor",
+       "TITLE": "Who Is Concerned about What? A Study of American, Chinese and Indian Users' Privacy Concerns on Social Networking Sites",
+	   "BOOKTITLE": "In Proceedings of the 4th International Conference on Trust and Trustworthy Computing",
+	   "ADDITIONAL_INFO": "(TRUST2011). [Conference paper, acceptance rate: TBA] ",
+	   "YEAR" : "2011"
+       
+ },
+ "publicationKey":"nudge" },
+ 
+    { "citationKey": "wangdrone16",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Y. Wang, H. Xia, Yaxing Yao, Y. Huang",
+       "TITLE": "Flying Eyes and Hidden Controllers: A Qualitative Study of People's Privacy Perceptions of Civilian Drones in the US",
+	   "BOOKTITLE": "Proceedings on Privacy Enhancing Technologies (PoPETS)",
+	   "ADDITIONAL_INFO": "2016 (3):1–19 ",
+	   "YEAR" : "2016"
+       
+ },
+ "publicationKey":"" },
+
+   { "citationKey": "",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Y. Wang, Y. Li, B. Semaan, J. Tang",
+       "TITLE": "Space Collapse: Reinforcing, Reconfiguring and Enhancing Chinese Social Practices through WeChat",
+	   "BOOKTITLE": "Proceedings of AAAI Conference on Web and Social Media",
+	   "ADDITIONAL_INFO": "(ICWSM 2016)",
+	   "YEAR" : "2016"
+       
+ },
+ "publicationKey":"" }, 
+
+  { "citationKey": "can",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "B. Dosono, J. Hayes, Y. Wang",
+       "TITLE": "'Im Stuck!': A Contextual Inquiry of People with Visual Impairments in Authentication. ",
+	   "BOOKTITLE": "Proceedings of the Symposium on Usable Privacy and Security",
+	   "ADDITIONAL_INFO": "(SOUPS2015)",
+	   "YEAR" : "2015"
+ },
+ "publicationKey":"" },
+ 
+  { "citationKey": "",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Y. Wang, Y. Li, J. Tang",
+       "TITLE": "'Dwelling and Fleeting Encounters: Exploring Why People Use WeChat - A Mobile Instant Messenger",
+	   "BOOKTITLE": "ACM SIGCHI Conference on Human Factors in Computing Systems",
+	   "ADDITIONAL_INFO": "(CHI2015)",
+	   "YEAR" : "2015"
+ },
+ "publicationKey":"" },
+ 
+
+ 
+ { "citationKey": "",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Y. Huang, H. Xia, A. Shema",
+       "TITLE": "The Mobile Crowdsourcing Genome",
+	   "BOOKTITLE": "Collective Intelligence Conference",
+	   "ADDITIONAL_INFO": "accepted as poster paper 2016",
+	   "YEAR" : "2016"       
+ },
+ "publicationKey":"dps" },
+ 
+ { "citationKey": "",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "C. Aragon, C. Hutto, A. Echenique, B. Fiore-Gartland, Y. Huang, J. Kim, G. Neff, W. Xing and J. Bayer",
+       "TITLE": "Developing a Research Agenda for Human-Centered Data Science",
+	   "BOOKTITLE": "ACM CSCW Workshop on Developing a Research Agenda for Human-Centered Data Science",
+	   "ADDITIONAL_INFO": "CSCW 2016",
+	   "YEAR" : "2016"       
+ },
+ "publicationKey":"" }, 
+
+
+   { "citationKey": "nudge_journal",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "P. Leon, I. Adjerid, R. Balebako, L. Brandimarte, S. Komanduri, F. Schaub, M. Sleeper, Y. Wang, S. Wilson, A. Acquisti, L. Cranor, N. Sadeh",
+       "TITLE": "Nudges for Privacy and Security: Understanding and Assisting Users’ Choices Online",
+	   "BOOKTITLE": "ACM Computing Surveys",
+	   "ADDITIONAL_INFO": "[Journal paper] ",
+	   "YEAR" : "2017"
+       
+ },
+"publicationKey":"nudge"},
+
+
+   { "citationKey": "PETS_bystander",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Y. Wang, H. Xia, Y. Yao, Y. Huang",
+       "TITLE": "Flying Eyes and Hidden Controllers: A Qualitative Study of People’s Privacy Perceptions of Civilian Drones in The US",
+	   "BOOKTITLE": "Proceedings on Privacy Enhancing Technologies 2016 (3):172-190",
+	   "ADDITIONAL_INFO": "[Journal paper] ",
+	   "YEAR" : "2016"
+       
+ },
+"publicationKey":"drone"},
+
+   { "citationKey": "CHI2017_short",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Y. Yao, H. Xia, Y. Huang, Y. Wang",
+       "TITLE": "Free to Fly in Public Spaces: Drone Controllers Privacy Perceptions and Practices",
+	   "BOOKTITLE": "Proceedings of the ACM Conference on Human Factors in Computer Systems (CHI 2017)",
+	   "ADDITIONAL_INFO": "[Conference paper] ",
+	   "YEAR" : "2017"
+       
+ },
+"publicationKey":"drone"},
+
+   { "citationKey": "CHI2017_long",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Y. Yao, H. Xia, Y. Huang, Y. Wang",
+       "TITLE": "Privacy Mechanisms for Drones: Perceptions of Drone Controllers and Bystanders",
+	   "BOOKTITLE": "Proceedings of the ACM Conference on Human Factors in Computer Systems (CHI 2017)",
+	   "ADDITIONAL_INFO": "[Conference paper] ",
+	   "YEAR" : "2017"
+       
+ },
+"publicationKey":"drone"},
+
+
+   { "citationKey": "CSCW2017_OBA",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Y. Yao, D. Lo Re, Y. Wang",
+       "TITLE": "Folk Models of Online Behavioral Advertising",
+	   "BOOKTITLE": "Proceedings of the ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW 2017)",
+	   "ADDITIONAL_INFO": "[Conference paper] ",
+	   "YEAR" : "2017"
+       
+ },
+"publicationKey":"mirror"},
+
+
+{ "citationKey": "stakeholderdgo",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Yun Huang, Qunfang Wu, Youyang Hou",
+       "TITLE": "Examining Twitter Mentions Between Police Agencies and Public Users through the Lens of Stakeholder Theory",
+     "BOOKTITLE": "the 18th Annual International Conference on Digital Governmental Research (DG.O 2017)",
+     "ADDITIONAL_INFO": "",
+     "YEAR" : "2017"
+       
+ },
+ "publicationKey":"dps" },
+
+
+  { "citationKey": "CROWDSOURCING_PS",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Yun Huang, Qunfang Wu",
+       "TITLE": "BandCaption: Crowdsourcing Video Caption Corrections",
+     "BOOKTITLE": "Collective Intelligence Conference",
+    "YEAR" : "2017"    
+       
+ },
+"publicationKey":"can" },
+
+
+ 
+
+   { "citationKey": "canjournal",
+    "entryType": "Journal",
+    "entryTags": 
+     { "AUTHOR": "Brian Dobreski, Yun Huang",
+       "TITLE": "``Ontology Informed Design to Advance Developers’ Informal Online Learning",
+     "BOOKTITLE": "Journal of Educational Technology & Society",
+     "ADDITIONAL_INFO": "[Journal paper] ",
+     "YEAR" : "2017"
+       
+ },
+ "publicationKey":"auth"},
+
+  { "citationKey": "ubicomp2016_uniauth",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "N. Barbosa, J. Hayes, Y. Wang",
+       "TITLE": "``UniPass: Design and Evaluation of A Smart Device-Based Password Manager for Visually Impaired Users",
+	   "BOOKTITLE": "Proceedings of 2016 ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp 2016)",
+	   "ADDITIONAL_INFO": "[Conference paper] ",
+	   "YEAR" : "2016"
+       
+ },
+ "publicationKey":"auth"},
+
+
+  { "citationKey": "iconference2017_uniauth",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "B. Dosono, J. Hayes, Y. Wang",
+       "TITLE": "``They Should Be Convenient and Strong'': Password Perceptions and Practices of Visually Impaired Users",
+     "BOOKTITLE": "Proceedings of the iConference 2017",
+     "ADDITIONAL_INFO": "[Conference paper] ",
+     "YEAR" : "2017"
+       
+ },
+ "publicationKey":"auth"},
+
+   { "citationKey": "iconference2017can",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Brian Dobreski, Yun Huang",
+       "TITLE": "``Applying Motivational Design to Support Informal Learning of Universal Design for Web Applications",
+     "BOOKTITLE": "Proceedings of the iConference 2017",
+     "ADDITIONAL_INFO": "[Conference paper] ",
+     "YEAR" : "2017"
+       
+ },
+ "publicationKey":"can"},
+
+  { "citationKey": "icwsm2016_wechat",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Y. Wang, Y. Li, B. Semaan, J. Tang",
+       "TITLE": "``Space Collapse: Reinforcing, Reconfiguring and Enhancing Chinese Social Practices through WeChat",
+	   "BOOKTITLE": "Proceedings of the 10th International AAAI Conference on Web and Social Media (ICWSM)",
+	   "ADDITIONAL_INFO": "[Conference paper] ",
+	   "YEAR" : "2016"
+       
+ },
+ "publicationKey":"mobile-sns"},
+
+   { "citationKey": "CSCW2016_OBA",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "Y. Wang, H. Xia, Y. Huang",
+       "TITLE": "Examining American and Chinese Internet Users’ Contextual Privacy Preferences of Behavioral Advertising",
+	   "BOOKTITLE": "Proceedings of the ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW 2016)",
+	   "ADDITIONAL_INFO": "[Conference paper] ",
+	   "YEAR" : "2016"
+       
+ },
+"publicationKey":"mirror"},
+
+
+   { "citationKey": "SOUPS2015_uniauth",
+    "entryType": "INPROCEEDINGS",
+    "entryTags": 
+     { "AUTHOR": "B. Dosono, J. Hayes, Y. Wang",
+       "TITLE": "``I'm Stuck!'': A Contextual Inquiry of People with Visual Impairments in Authentication",
+	   "BOOKTITLE": "Proceedings of the Symposium on Usable Privacy and Security (SOUPS2015)",
+	   "ADDITIONAL_INFO": "[Conference paper] ",
+	   "YEAR" : "2015"
+       
+ },
+"publicationKey":"auth"}
+
+]

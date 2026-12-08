@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">SALT crystal</title>
+  <desc id="desc">An asymmetric silver crystal with a stepped inner facet, inspired by cubic salt growth and a descending path of exploration.</desc>
+  <g stroke="#E4E9EC" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M59 10 100 33 108 72 69 109 23 88 12 45Z" stroke-width="1.8"/>
+    <path d="M59 10 66 49 108 72M12 45 66 49 69 109M66 49 100 33M66 49 23 88" stroke-width="1.35"/>
+    <path d="M59 10 33 31 12 45M33 31 66 49M100 33 82 27 59 10" stroke-width="1" opacity=".65"/>
+    <path d="M33 31 37 53 24 66 29 81 50 91 69 109" stroke-width="1.15"/>
+    <path d="M37 53 58 64 62 86 50 91M58 64 80 53M62 86 89 74 108 72" stroke-width="1.05" opacity=".76"/>
+    <path d="M82 27 86 43 80 53 89 74" stroke-width=".9" opacity=".48"/>
+  </g>
+  <g fill="#F1F3F2">
+    <circle cx="66" cy="49" r="1.65"/>
+    <circle cx="37" cy="53" r="1.15"/>
+    <circle cx="62" cy="86" r="1.15"/>
+  </g>
+</svg>

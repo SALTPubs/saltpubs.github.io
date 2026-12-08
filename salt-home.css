@@ -1,0 +1,400 @@
+/* 正式首页首屏样式；样片文件保持独立，不随主站修改。 */
+.ocean-atlas { margin: 0; background: #020d15; color: #eeeae2; font-family: var(--font-serif); -webkit-font-smoothing: antialiased; }
+.ocean-atlas * { box-sizing: border-box; }
+.ocean-atlas a { color: inherit; text-decoration: none; }
+.ocean-atlas :is(a,button):focus-visible { outline: 2px solid #c68f60; outline-offset: 5px; }
+.ocean-atlas .atlas-page { position: relative; isolation: isolate; padding-bottom: 3.85vw; overflow: hidden; }
+.ocean-atlas .atlas-environment { position: absolute; inset: 0; z-index: -3; background:none; pointer-events: none; }
+.ocean-atlas .atlas-beam-canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -3; pointer-events: none; visibility: hidden; }
+.ocean-atlas .atlas-beam-canvas[data-ready="true"] { visibility: visible; }
+.ocean-atlas .atlas-water-details { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+.ocean-atlas .atlas-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.ocean-atlas .atlas-contours { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -2; color: #227096; opacity: .40; pointer-events: none; }
+.ocean-atlas .atlas-direction-labels { font: 9px var(--font-sans); letter-spacing: 1.5px; }
+.ocean-atlas .atlas-edge-marks { opacity: .65; }
+.ocean-atlas .atlas-jellyfish { position: absolute; top: 5.8vw; right: 2.8vw; width: 15.5vw; height: auto; opacity: .28; pointer-events: none; z-index: -1; filter: blur(var(--atlas-jelly-blur, .35px)) contrast(var(--atlas-jelly-contrast, .82)) saturate(.85) hue-rotate(7deg); mask-image: linear-gradient(to bottom, #000 0%, #000 23%, #000d 48%, #0005 79%, transparent 100%); -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 23%, #000d 48%, #0005 79%, transparent 100%); transform-origin: 67% 15%; }
+.ocean-atlas .atlas-jellyfish > img { display:block; width:100%; height:auto; }
+/* 同一只水母的左上伞缘受光：原图 alpha × 局部椭圆遮罩，无外发光或触须提亮。 */
+.ocean-atlas .jelly-rim-light { position:absolute; inset:0; background:#bbdfed; mix-blend-mode:screen; opacity:.38; mask-image:url('images/ocean-atlas/jellyfish.png'),radial-gradient(ellipse 13% 8% at 61% 8%,#0009,transparent 100%); mask-size:100% 100%; mask-repeat:no-repeat; mask-composite:intersect; }
+.ocean-atlas .atlas-page { font-family:var(--font-serif); }
+.ocean-atlas .atlas-header { display: flex; align-items: center; padding: 14px 3.6vw; gap: 7.6vw; min-height: 64px; position: relative; z-index: 5; }
+.ocean-atlas .atlas-brand { display: inline-flex; gap: 14px; align-items: center; }
+.ocean-atlas .atlas-brand img { display: block; }
+.ocean-atlas .atlas-brand span { font-size: 21px; letter-spacing: .26em; }
+.ocean-atlas .atlas-intro { margin: 2.15vw 6.5vw 0; }
+.ocean-atlas .atlas-affiliation { margin: 0 0 .4vw; font: 10px/1.5 var(--font-sans); letter-spacing: .30em; text-transform: uppercase; color: #b2b3b5; }
+.ocean-atlas h1 { margin: 0; font-weight: 400; font-size: 7.8vw; line-height: .90; letter-spacing: -.04em; }
+.ocean-atlas h1, .ocean-atlas .atlas-card h3 { font-family: var(--font-serif); font-synthesis: none; }
+.ocean-atlas .atlas-subtitle { margin: .72vw 0 0; color: #d69968; font: 20px/1.4 var(--font-sans); letter-spacing: .18em; }
+.ocean-atlas .atlas-description { margin: 1.05vw 0 0; max-width: 1000px; color: #b9b9b9; font-size: 19px; line-height: 1.5; }
+.ocean-atlas .atlas-research { margin: 2.2vw 3.55vw 0 23.15vw; }
+.ocean-atlas .atlas-research h2 { display: flex; align-items: center; gap: 12px; margin: 0 0 20px; text-transform: uppercase; font: 13px/1.5 var(--font-sans); letter-spacing: .26em; font-weight: 400; }
+.ocean-atlas .atlas-research h2::after { content: ''; height: 1px; flex: 1; margin-left: 8px; background: #c3c1b451; }
+.ocean-atlas .atlas-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.45vw; }
+.ocean-atlas .atlas-card { display: block; position: relative; aspect-ratio: .765; border: 1px solid #aab2b278; background: #041019; min-width: 0; }
+.ocean-atlas .atlas-cover, .ocean-atlas .atlas-card-video { display:block; position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.ocean-atlas .atlas-cover { z-index:0; }
+.ocean-atlas .atlas-card-video { z-index:1; visibility:hidden; background:transparent; pointer-events:none; }
+.ocean-atlas .atlas-card-video[data-ready="true"] { visibility:visible; }
+.ocean-atlas .atlas-card:nth-child(1) :is(.atlas-cover,.atlas-card-video) { object-position:50% 48%; }
+.ocean-atlas .atlas-card:nth-child(2) :is(.atlas-cover,.atlas-card-video) { object-position:49% 48%; }
+.ocean-atlas .atlas-card:nth-child(3) :is(.atlas-cover,.atlas-card-video) { object-position:52% 46%; }
+.ocean-atlas .atlas-card-refraction { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; visibility: hidden; }
+.ocean-atlas .atlas-card-refraction[data-ready="true"] { visibility: visible; z-index:2; }
+.ocean-atlas .atlas-card-caption { position: absolute; inset: auto 0 0; z-index:3; padding: 35px 19px 18px; background: linear-gradient(transparent, #030f17ed 34%, #030e16 100%); }
+.ocean-atlas .atlas-card h3 { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin: 0; font-size: clamp(18px, 1.72vw, 34px); font-weight: 400; line-height: 1.3; letter-spacing: -.025em; }
+.ocean-atlas .atlas-card h3 span { font-size: .9em; font-weight: 400; flex-shrink: 0; }
+.ocean-atlas .atlas-card-caption p { border-top: 1px solid #c2c1b751; padding-top: 13px; margin: 9px 0 0; color: #b8b7b0; font: 8px/1.5 var(--font-sans); letter-spacing: .13em; text-transform: uppercase; }
+.ocean-atlas .atlas-skip { position: fixed; top: -100px; left: 20px; z-index: 10; background: #07151f; padding: 12px; }
+.ocean-atlas .atlas-skip:focus { top: 12px; }
+@media (min-width: 1800px) {
+  .ocean-atlas .atlas-subtitle { font-size: 1.26vw; }
+  .ocean-atlas .atlas-description { font-size: 1.2vw; max-width: 65vw; }
+}
+@media (max-width: 1100px) {
+  .ocean-atlas .atlas-header { gap: 6vw; }
+  .ocean-atlas .atlas-intro { margin-top: 35px; }
+  .ocean-atlas .atlas-subtitle { font-size: 17px; }
+  .ocean-atlas .atlas-description { max-width: 75%; font-size: 17px; }
+  .ocean-atlas .atlas-research { margin-left: 11vw; margin-top: 36px; }
+  .ocean-atlas .atlas-card-caption { padding: 35px 12px 14px; }
+  .ocean-atlas .atlas-card h3 { font-size: 20px; }
+  .ocean-atlas .atlas-card-caption p { min-height: 38px; letter-spacing: .07em; }
+}
+@media (max-width: 700px) {
+  .ocean-atlas .atlas-page { padding-bottom: 36px; }
+  .ocean-atlas .atlas-header { padding: 20px 6vw; flex-wrap: wrap; gap: 17px; }
+  .ocean-atlas .atlas-brand img { width: 30px; height: 30px; }
+  .ocean-atlas .atlas-brand span { font-size: 19px; }
+  .ocean-atlas .atlas-intro { margin: 26px 7vw 0; }
+  .ocean-atlas .atlas-affiliation { font-size: 8px; letter-spacing: .18em; max-width: 290px; line-height: 1.8; margin-bottom: 12px; }
+  .ocean-atlas h1 { font-size: clamp(60px, 15vw, 98px); }
+  .ocean-atlas .atlas-subtitle { max-width: 290px; font-size: 15px; line-height: 1.6; letter-spacing: .12em; margin-top: 14px; }
+  .ocean-atlas .atlas-description { max-width: 90%; font-size: 17px; line-height: 1.55; margin-top: 20px; }
+  .ocean-atlas .atlas-jellyfish { top: 165px; right: -30px; width: 145px; opacity: .18; }
+  .ocean-atlas .atlas-research { margin: 45px 7vw 0; }
+  .ocean-atlas .atlas-research h2 { font-size: 11px; margin-bottom: 18px; }
+  .ocean-atlas .atlas-cards { grid-template-columns: 1fr; gap: 24px; }
+  .ocean-atlas .atlas-card { aspect-ratio: .80; }
+  .ocean-atlas .atlas-card-caption { padding: 35px 18px 18px; }
+  .ocean-atlas .atlas-card h3 { font-size: clamp(21px, 6vw, 32px); }
+  .ocean-atlas .atlas-card-caption p { font-size: 8px; min-height: 0; }
+  .ocean-atlas .atlas-environment { background:none; }
+  .ocean-atlas .atlas-contours { opacity: .32; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ocean-atlas .atlas-card-video, .ocean-atlas .atlas-card-refraction { display:none; }
+}
+/* 整页与页脚同为深海色（--depth-floor）。首屏不再从浅青起笔。 */
+.ocean-atlas.site-home {
+  --d-about:18%; --d-people:34%; --d-pubs:62%; --d-funding:80%;
+  background-color:var(--depth-floor);
+  position:relative; isolation:isolate;
+  background-image:none;
+}
+/* 首屏底部渐入 About 起始水色；同一光束的余光与 body 上同一椭圆同心，跨过分界不留接缝。 */
+.ocean-atlas .atlas-page::after { content:none; }
+/* 视口大小的固定装饰层，位于正文之下且不接收指针事件。 */
+.ocean-atlas .depth-details { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+@media print { .ocean-atlas .depth-details { display: none; } }
+/* ---------- 首页栏目入口与概览 ---------- */
+.salt-main .section-actions { margin:34px 0 0; }
+.salt-main :is(.home-reading,.detail-body) .view-link { display:inline-flex; align-items:center; gap:10px; padding:11px 18px; border:1px solid #d6996899; background:#d699680f; color:var(--paper); font:13px/1.4 var(--font-sans); letter-spacing:.12em; text-transform:uppercase; text-decoration:none; }
+.salt-main :is(.home-reading,.detail-body) .view-link:hover { background:#d6996829; border-color:var(--copper); color:#fff1de; }
+.salt-main .home-members { margin-top:40px; }
+.salt-main .home-members h3, .salt-main .overview-grid h3 { font-size:24px; margin:0 0 6px; }
+.salt-main .overview-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:44px; }
+.salt-main .overview-grid .muted { margin:0; }
+.salt-main .overview-list { list-style:none; margin:16px 0 12px; padding:0; }
+.salt-main .overview-list li { padding:12px 0; border-bottom:1px solid var(--line); font-size:15px; line-height:1.6; }
+.salt-main .overview-date { display:block; color:var(--muted); font-size:12px; letter-spacing:.06em; }
+.salt-main .partner-logos { list-style:none; display:flex; flex-wrap:wrap; align-items:center; gap:26px 38px; margin:20px 0 30px; padding:0; }
+.salt-main :is(.home-reading,.detail-body) .partner-logos a { display:flex; align-items:center; padding:0; background:none; color:var(--paper); text-decoration:none; }
+.salt-main .partner-logos img { display:block; width:auto; max-width:190px; object-fit:contain; }
+.salt-main #partners .partner-logos img { max-height:46px; }
+.salt-main .sponsor-logos { list-style:none; display:flex; flex-wrap:wrap; align-items:center; gap:26px 38px; margin:22px 0 30px; padding:0; }
+.salt-main :is(.home-reading,.detail-body) ul.sponsor-logos a { display:block; padding:0; border:0; background:none; text-decoration:none; opacity:.78; transition:opacity .2s; }
+.salt-main :is(.home-reading,.detail-body) ul.sponsor-logos a:hover { opacity:1; }
+.salt-main .sponsor-logos img { display:block; width:auto; }
+.salt-main .sponsor-logos .partner-wordmark { color:var(--paper); }
+.salt-main .section-label h2 { overflow-wrap:normal; hyphens:auto; font-size:clamp(30px,2.7vw,38px); }
+html.detail-open { overflow:hidden; }
+
+/* ---------- 首屏：Logo 在右上（不占文档流），标题区随之上移 ---------- */
+.ocean-atlas .atlas-header { position:absolute; top:0; right:0; min-height:0; padding:18px 3.6vw; }
+.ocean-atlas .atlas-brand { filter:drop-shadow(0 1px 10px #010a13e6); }
+.ocean-atlas .atlas-brand span { color:#f1f3f2; }
+.ocean-atlas .atlas-intro { margin-top:clamp(40px,4.4vw,84px); }
+
+/* ---------- 统一详情窗口：居中大弹窗、外围压暗模糊 ---------- */
+.salt-main .detail-layer { width:min(86vw,1240px); height:85dvh; max-width:none; max-height:none; margin:auto; padding:0; overflow:hidden; border:0; background:#010a13; color:var(--paper); box-shadow:0 32px 90px #000b; }
+.salt-main .detail-layer::backdrop { background:#01070da6; -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); }
+.salt-main .detail-scroll { height:100%; overflow-y:auto; overscroll-behavior:contain;
+  background:linear-gradient(to bottom, #020d15c4 0, #020d15f2 300px, #010a13 560px) local, url('images/ocean-atlas/deep-sea-bg.png') center top / max(1400px,100%) auto no-repeat local, #010a13; }
+.salt-main :is(.detail-scroll,.research-text) { scrollbar-width:none; -ms-overflow-style:none; }
+.salt-main :is(.detail-scroll,.research-text)::-webkit-scrollbar { display:none; }
+.salt-main .detail-close { position:absolute; top:14px; left:20px; z-index:3; display:grid; place-items:center; width:42px; height:42px; padding:0; border:1px solid #9fb2ba88; border-radius:50%; background:#020d15d9; color:var(--paper); font:15px/1 var(--font-sans); }
+.salt-main .detail-close:hover { border-color:var(--copper); color:var(--copper); }
+.salt-main .detail-body { max-width:1120px; margin:0 auto; padding:76px clamp(28px,5vw,72px) 72px; color:#c6d0d3; }
+.salt-main .detail-body [id] { scroll-margin-top:24px; }
+.salt-main .detail-head { margin-bottom:40px; }
+.salt-main .detail-head .eyebrow { margin:0; }
+.salt-main #detail-title { margin:10px 0 0; color:var(--paper); font-size:clamp(30px,3vw,44px); line-height:1.15; letter-spacing:-.02em; }
+.salt-main #detail-title:focus { outline:none; }
+.salt-main .detail-intro { max-width:760px; font-size:18px; }
+.salt-main .detail-head .muted { margin:14px 0 0; }
+.salt-main .detail-project { display:flow-root; margin:0 0 42px; }
+.salt-main .detail-project h4 { margin:0 0 10px; color:var(--paper); font:400 20px/1.35 var(--font-serif); }
+.salt-main .detail-project h5 { margin:22px 0 10px; color:var(--copper); font:11px/1.6 var(--font-sans); letter-spacing:.19em; text-transform:uppercase; }
+.salt-main .detail-project p { margin:0; }
+.salt-main .detail-project p + p { margin-top:14px; }
+.salt-main .detail-pubs { margin:0; padding-left:20px; font-size:14px; line-height:1.7; }
+.salt-main .detail-pubs li { padding:6px 0; }
+.salt-main .detail-subhead { margin:30px 0 14px; color:var(--copper); font:11px/1.6 var(--font-sans); letter-spacing:.19em; text-transform:uppercase; }
+.salt-main .detail-news .news-entry { font-size:16px; }
+.salt-main .detail-body .reading-layout { max-width:none; }
+.salt-main .detail-body .content { margin-bottom:40px; }
+
+/* Research：手机为图上文下、单一纵向滚动；桌面见下方 split 布局 */
+.salt-main .research-detail { display:grid; gap:28px; }
+.salt-main .research-cover-media { position:relative; display:inline-block; width:100%; max-width:420px; line-height:0; border:0; overflow:hidden;
+  -webkit-mask-image:linear-gradient(to right, transparent, #000 16px, #000 calc(100% - 16px), transparent), linear-gradient(to bottom, transparent, #000 16px, #000 calc(100% - 16px), transparent);
+  -webkit-mask-composite:source-in;
+  mask-image:linear-gradient(to right, transparent, #000 16px, #000 calc(100% - 16px), transparent), linear-gradient(to bottom, transparent, #000 16px, #000 calc(100% - 16px), transparent);
+  mask-composite:intersect; }
+.salt-main .research-cover img { display:block; width:100%; height:auto; -webkit-user-drag:none; user-select:none; }
+.salt-main .research-cover-video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; visibility:hidden; pointer-events:none; }
+.salt-main .research-cover-video[data-ready="true"] { visibility:visible; }
+.salt-main .research-text .detail-group:first-of-type { margin-top:28px; }
+@media (min-width:701px) {
+  /* 桌面：左侧封面固定（适配可用高度、保持原比例），只有右侧正文滚动；滚到底不传给首页。 */
+  .salt-main .detail-layer[data-layout="split"] .detail-scroll { overflow:hidden; }
+  .salt-main .detail-layer[data-layout="split"] .detail-body { max-width:none; height:100%; padding:0; }
+  .salt-main .research-detail { grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); grid-template-rows:100%; gap:0; height:100%; }
+  .salt-main .research-cover { display:flex; align-items:center; justify-content:center; min-height:0; padding:clamp(24px,3.2vw,48px); background:#030f18e0; overflow:hidden; }
+  .salt-main .research-cover-media { width:auto; max-width:100%; max-height:100%; box-shadow:none; }
+  .salt-main .research-cover img { width:auto; max-width:100%; max-height:calc(85dvh - clamp(48px,6.4vw,96px)); }
+  .salt-main .research-text { min-height:0; overflow-y:auto; overscroll-behavior:contain; padding:56px clamp(28px,4vw,60px) 64px; }
+  .salt-main .research-text:focus { outline:none; }
+  .salt-main .research-text:focus-visible { outline:2px solid var(--copper); outline-offset:-6px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .salt-main .research-cover-video { display:none; }
+}
+@media (max-width:700px) {
+  .ocean-atlas .atlas-header { position:relative; justify-content:flex-end; padding:16px 6vw 0; }
+  .ocean-atlas .atlas-intro { margin-top:14px; }
+  .salt-main .overview-grid { grid-template-columns:1fr; }
+  .salt-main .detail-layer { width:100%; height:100dvh; border:0; box-shadow:none; }
+  .salt-main .detail-close { top:max(10px, env(safe-area-inset-top)); left:10px; }
+  .salt-main .detail-body { padding:64px 18px 64px; }
+}
+
+/* ================= 视觉精修：首屏网格、字体排版、About 与 People ================= */
+/* 首屏水色：蓝青更可辨认，四周保留幽暗；滤镜同时作用于静态底图与光束画布，二者始终一致。 */
+.ocean-atlas .atlas-environment, .ocean-atlas .atlas-beam-canvas { filter:none; }
+.ocean-atlas .atlas-page::before { content:none; }
+/* 底部仍需与 About 起始水色相接：底部 18vw 由 ::after 渐入 --depth-hero。 */
+.ocean-atlas .atlas-contours { opacity:.36; -webkit-mask-image:linear-gradient(to bottom, #000 70%, #0000 100%); mask-image:linear-gradient(to bottom, #000 70%, #0000 100%); }
+
+/* 首屏网格：Logo、标题、全称、简介、Research 标记与三张卡片共用同一内容框和左边线 */
+.ocean-atlas .atlas-header { padding:20px var(--page-inset); }
+.ocean-atlas .atlas-page { padding-bottom:clamp(56px,6vw,96px); }
+.ocean-atlas .atlas-intro { margin:clamp(48px,5vw,88px) var(--page-inset) 0; }
+.ocean-atlas .atlas-affiliation { margin:0 0 14px; font:400 var(--fs-label)/1.5 var(--font-sans); letter-spacing:var(--track-label); color:#b8c3c7; }
+.ocean-atlas .atlas-intro h1 { margin-left:-.045em; font-size:clamp(64px,7.6vw,132px); font-weight:400; line-height:.92; letter-spacing:-.035em; }
+.ocean-atlas .atlas-subtitle { margin:18px 0 0; font:400 clamp(15px,1.3vw,19px)/1.45 var(--font-sans); letter-spacing:.05em; }
+.ocean-atlas .atlas-description { margin:12px 0 0; max-width:36em; color:#c3ccd0; font:400 clamp(18px,1.45vw,21px)/1.5 var(--font-serif); }
+.ocean-atlas .atlas-research { margin:clamp(48px,5vw,80px) var(--page-inset) 0; }
+.ocean-atlas .atlas-research h2 { gap:16px; margin:0 0 18px; font:400 12px/1.5 var(--font-sans); letter-spacing:.22em; }
+.ocean-atlas .atlas-research h2::after { margin-left:0; }
+.ocean-atlas .atlas-cards { gap:clamp(16px,1.6vw,28px); }
+.ocean-atlas .atlas-card { aspect-ratio:.82; }
+.ocean-atlas .atlas-card h3 { font-size:clamp(20px,1.75vw,30px); font-weight:400; letter-spacing:-.015em; }
+.ocean-atlas .atlas-card-caption p { min-height:44px; font:400 10px/1.5 var(--font-sans); letter-spacing:.09em; }
+
+/* 下方栏目：与首屏同一内容框；左 1/3 栏目名，右 2/3 内容 */
+.salt-main.site-home .home-reading { width:auto; max-width:none; margin:0 var(--page-inset); padding:8px 0 var(--space-7); }
+.salt-main.site-home .home-section { grid-template-columns:minmax(0,1fr) minmax(0,2fr); column-gap:clamp(32px,5vw,88px); row-gap:var(--space-5); padding:clamp(64px,7vw,112px) 0; border-top:1px solid #68818e2e; }
+.salt-main.site-home .section-label h2 { margin:0; font-size:var(--fs-h2); letter-spacing:-.01em; }
+.salt-main.site-home .section-label .muted { margin:12px 0 0; }
+.salt-main.site-home .section-copy { color:#c9d3d6; font-size:var(--fs-reading); line-height:var(--lh-reading); }
+.salt-main.site-home .section-copy h3 { font-size:var(--fs-h3); }
+.salt-main.site-home :is(.home-reading,.detail-body) .view-link { padding:11px 20px; font:400 14px/1.4 var(--font-sans); letter-spacing:.02em; text-transform:none; }
+
+/* About：左栏栏目名与极淡洋流线（静态，不拦截交互），右栏约 68 字符行长 */
+.salt-main.site-home .about-copy > p { max-width:var(--measure); margin:0 0 1.15em; }
+.salt-main.site-home .about-copy > p:first-child { max-width:60ch; color:var(--paper); font-size:var(--fs-lead); line-height:1.65; }
+.salt-main.site-home .about-copy .opportunities { max-width:var(--measure); margin-top:var(--space-5); padding:var(--space-4) 0 0; border-left:0; border-top:1px solid #68818e40; }
+.salt-main.site-home .opportunities h3 { margin:0 0 10px; font-size:var(--fs-h4); }
+.salt-main.site-home .opportunities p { margin:0; color:#b9c5c9; font-size:var(--fs-body); }
+
+/* People：导师在右栏并排；学生群落占满宽度，三列两行，用网格列偏移形成松散围合（DOM 顺序 = 阅读顺序） */
+.salt-main.site-home .director h3 { margin:6px 0 0; font-size:30px; }
+.salt-main.site-home .director p:not(.eyebrow) { margin:12px 0; color:#b9c5c9; font-size:15px; line-height:1.7; }
+/* 洋流椭圆略宽于群落框，沿外缘经过而不穿过头像、正文或链接 */
+.salt-main.site-home .home-members { position:relative; margin:0; }
+
+@media (min-width:1800px) {
+  .ocean-atlas .atlas-subtitle { font-size:19px; }
+  .ocean-atlas .atlas-description { font-size:21px; max-width:36em; }
+}
+@media (max-width:1100px) {
+  .ocean-atlas .atlas-intro { margin-top:40px; }
+  .ocean-atlas .atlas-description { max-width:34em; font-size:18px; }
+  .ocean-atlas .atlas-research { margin-left:var(--page-inset); margin-top:44px; }
+  .ocean-atlas .atlas-card h3 { font-size:clamp(18px,2.1vw,22px); }
+}
+@media (max-width:700px) {
+  .ocean-atlas .atlas-header { padding:16px var(--page-inset) 0; }
+  .ocean-atlas .atlas-intro { margin:18px var(--page-inset) 0; }
+  .ocean-atlas .atlas-affiliation { font-size:10px; letter-spacing:.12em; }
+  .ocean-atlas .atlas-intro h1 { font-size:clamp(58px,16vw,96px); }
+  .ocean-atlas .atlas-subtitle { max-width:22em; font-size:15px; letter-spacing:.03em; }
+  .ocean-atlas .atlas-description { font-size:18px; }
+  .ocean-atlas .atlas-research { margin:40px var(--page-inset) 0; }
+  .ocean-atlas .atlas-card { aspect-ratio:.82; }
+  .ocean-atlas .atlas-card h3 { font-size:clamp(21px,6vw,30px); }
+  .salt-main.site-home .home-section { grid-template-columns:1fr; row-gap:var(--space-4); padding:56px 0; }
+  .salt-main.site-home .about-copy > p:first-child { font-size:var(--fs-reading); }
+}
+
+/* ================= 第三轮：标题光学尺寸、About 留白、People 椭圆围合 ================= */
+.ocean-atlas .atlas-intro h1 { font-optical-sizing:none; font-variation-settings:'opsz' 60; }
+.ocean-atlas .atlas-card h3 { font-optical-sizing:none; font-variation-settings:'opsz' 22; }
+.salt-main.site-home .section-label h2 { font-size:clamp(40px,4.2vw,62px); font-variation-settings:'opsz' 36; letter-spacing:-.015em; }
+.salt-main.site-home #publications { padding-block:clamp(48px,5vw,72px); }
+
+/* People：单栏；导师并排在上，学生为正常三列网格（规则见文件末尾）。 */
+.salt-main.site-home .people-section { display:block; }
+.salt-main.site-home .people-group-label { margin:0 0 var(--space-4); color:var(--muted); font:400 12px/1.5 var(--font-sans); letter-spacing:.18em; text-transform:uppercase; }
+.salt-main.site-home .people-directors { margin-top:var(--space-4); }
+.salt-main.site-home .people-directors .director-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(28px,4vw,72px); max-width:1120px; }
+.salt-main.site-home .people-directors .director { grid-template-columns:120px minmax(0,1fr); gap:24px; }
+.salt-main.site-home .people-directors .director-photo { width:120px; height:120px; margin:0; }
+.salt-main.site-home .people-students { margin-top:clamp(40px,4vw,64px); }
+.salt-main.site-home .people-actions { margin:var(--space-5) 0 0; text-align:center; }
+/* 首屏简介：无衬线，清楚易读 */
+.ocean-atlas .atlas-description { max-width:46em; color:#c3ccd0; font:400 clamp(17px,1.3vw,19px)/1.6 var(--font-sans); }
+@media (max-width:1000px) {
+  .salt-main.site-home .people-directors .director { display:block; }
+  .salt-main.site-home .people-directors .director-photo { width:104px; height:104px; margin-bottom:16px; }
+}
+@media (max-width:700px) {
+  .salt-main.site-home .people-directors .director-grid { grid-template-columns:1fr; }
+  .salt-main.site-home .people-directors .director { display:grid; grid-template-columns:88px minmax(0,1fr); gap:18px; }
+  .salt-main.site-home .people-directors .director-photo { width:88px; height:88px; margin:0; }
+}
+
+/* ================= 第七轮：底部沉积留出少量空间（页脚文字不被沉积压住） ================= */
+.salt-main.site-home .site-footer { padding-bottom:60px; }
+
+/* ================= 第八轮：People 统一排版、研究方向与悬停受光 =================
+   参数集中在 .people-section：内容宽度、头像尺寸、分组间距、文字颜色、悬停受光强度与过渡时长。 */
+/* 导师与学生共用同一个居中的内容容器 */
+.salt-main.site-home .people-directors, .salt-main.site-home .people-students { max-width:var(--people-width); margin-inline:auto; }
+.salt-main.site-home .people-group-label { text-align:center; }
+.salt-main.site-home .people-directors { margin-top:var(--space-5); }
+.salt-main.site-home .people-students { margin-top:var(--people-gap); }
+/* 导师：头像在上，身份、姓名、简介、网站链接居中；两列等宽，网站链接在底部对齐 */
+.salt-main.site-home .people-directors .director-grid { grid-template-columns:repeat(2,minmax(0,340px)); justify-content:center; column-gap:clamp(40px,7vw,104px); row-gap:48px; max-width:none; }
+.salt-main.site-home .people-directors .director { display:flex; flex-direction:column; align-items:center; gap:0; text-align:center; }
+.salt-main.site-home .people-directors .director > a { display:block; margin-bottom:18px; }
+.salt-main.site-home .people-directors .director-photo { width:var(--director-photo); height:var(--director-photo); margin:0; }
+.salt-main.site-home .people-directors .director > div { display:flex; flex:1; flex-direction:column; align-items:center; }
+.salt-main.site-home .people-directors .director h3 { margin:4px 0 0; font-size:28px; }
+.salt-main.site-home .people-directors .director p:not(.eyebrow) { max-width:34ch; margin:12px 0 14px; color:var(--people-text); font-size:15px; line-height:1.65; }
+.salt-main.site-home .people-directors .director .text-link { margin-top:auto; }
+/* 学生：头像 → 姓名 → 研究方向 → 链接；围合参数 */
+.salt-main.site-home .member-focus { max-width:28ch; margin:6px auto 0; color:var(--people-text); font-size:14px; line-height:1.5; }
+@media (max-width:1000px) {
+  .salt-main.site-home .people-directors .director { display:flex; }
+  .salt-main.site-home .people-directors .director-photo { width:112px; height:112px; margin:0; }
+}
+@media (max-width:700px) {
+  .salt-main.site-home .people-section { --director-photo:104px; }
+  .salt-main.site-home .people-directors .director-grid { grid-template-columns:minmax(0,340px); }
+  .salt-main.site-home .people-directors .director { display:flex; }
+  .salt-main.site-home .people-directors .director-photo { width:var(--director-photo); height:var(--director-photo); }
+}
+
+/* ================= 第十轮：学生正常网格、头像放大＋外圈柔光、收紧 Funding 到页脚 =================
+   参数：网格间距 --grid-row-gap / --grid-col-gap / --grid-label-gap；头像 --student-photo；
+   悬停 --hover-scale（照片放大）、--hover-glow（外圈柔光颜色与强度）、--hover-spread（外扩范围）、--hover-time（过渡时长）。 */
+.salt-main.site-home .people-section { --people-width:900px; --director-photo:128px; --student-photo:84px;
+  --people-gap:56px; --grid-row-gap:40px; --grid-col-gap:32px; --grid-label-gap:32px;
+  --people-text:#b6c4c9; --hover-scale:1.08; --hover-glow:rgba(170,222,236,.5); --hover-spread:16px; --hover-time:.3s; }
+.salt-main.site-home .people-students { margin-top:var(--people-gap); }
+.salt-main.site-home .people-students .people-group-label { margin-bottom:var(--grid-label-gap); }
+.salt-main.site-home .student-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); column-gap:var(--grid-col-gap); row-gap:var(--grid-row-gap); max-width:860px; margin:0 auto; }
+.salt-main.site-home .student-item { display:flex; flex-direction:column; align-items:center; gap:0; min-width:0; text-align:center; }
+.salt-main.site-home .student-item h4 { font-size:21px; transition:color var(--hover-time) ease; }
+.salt-main.site-home .student-item .member-focus { min-height:3em; }          /* 为两行研究方向预留适度空间，使同一行链接对齐 */
+.salt-main.site-home .student-item .member-links { justify-content:center; margin-top:8px; }
+/* 头像：容器不裁切；照片自身为圆形。悬停时容器整体放大（含细边线），外圈柔光是独立的 ::after，不会被裁掉 */
+.salt-main.site-home .member-photo-wrap { position:relative; display:block; width:var(--student-photo); height:var(--student-photo); margin-bottom:16px; border-radius:50%; transition:transform var(--hover-time) ease; }
+.salt-main.site-home .member-photo-wrap .member-photo { width:100%; height:100%; margin:0; }
+.salt-main.site-home .member-photo-wrap::after { content:''; position:absolute; inset:0; border-radius:50%; pointer-events:none; opacity:0;
+  box-shadow:0 0 var(--hover-spread) calc(var(--hover-spread) * .25) var(--hover-glow); transition:opacity var(--hover-time) ease; }
+.salt-main.site-home .student-item:is(:hover, :focus-within) .member-photo-wrap { transform:scale(var(--hover-scale)); }
+.salt-main.site-home .student-item:is(:hover, :focus-within) .member-photo-wrap::after { opacity:1; }
+.salt-main.site-home .student-item:is(:hover, :focus-within) h4 { color:#fbfaf6; }
+@media (prefers-reduced-motion: reduce) {
+  .salt-main.site-home .student-item:is(:hover, :focus-within) .member-photo-wrap { transform:none; }
+}
+.salt-main.site-home .people-actions { margin-top:48px; }
+/* 两列 / 一列：按最长内容（三条链接约 230px、研究方向约 28 字符）决定断点 */
+@media (max-width:860px) { .salt-main.site-home .student-grid { grid-template-columns:repeat(2,minmax(0,1fr)); max-width:600px; } }
+@media (max-width:540px) { .salt-main.site-home .student-grid { grid-template-columns:1fr; max-width:340px; row-gap:40px; }
+  .salt-main.site-home .student-item .member-focus { min-height:0; } }
+/* Funding 到页脚：去掉为插画预留的空白 */
+.salt-main.site-home .home-reading { padding-bottom:0; }
+.salt-main.site-home #funding { padding-bottom:clamp(56px,5vw,72px); }
+
+/* ================= 第十二轮：学生头像共同缓浪（位移由 salt-home.js 写入 translate，与悬停的 transform: scale 分开） ================= */
+@media (prefers-reduced-motion: reduce), (max-width:699px) {
+  .salt-main.site-home .student-item .member-photo-wrap { translate:none; }
+}
+
+/* ================= 第十三轮：右侧章节导航（深度刻度 + 盐晶整页进度 + 短尾迹） =================
+   参数：--nav-h 刻度高度、--nav-right 距右边、--nav-line / --nav-label / --nav-active 颜色；尺寸与跟随参数见 salt-nav.js 的 NAV。 */
+.salt-main .depth-nav { --nav-h:300px; --nav-right:28px; --nav-rail:30px; --nav-gap:12px;
+  --nav-line:rgba(140,176,190,.34); --nav-tick:rgba(140,176,190,.26); --nav-label:#90a6b0; --nav-active:#f1ede4; --nav-hover:#e0ad83;
+  position:fixed; z-index:30; pointer-events:none; font:400 12px/1 var(--font-sans); letter-spacing:.04em; }
+.salt-main .depth-nav[hidden] { display:none; }
+html.detail-open .salt-main .depth-nav, html.detail-open .depth-nav { display:none; }
+.salt-main .depth-nav ol { list-style:none; margin:0; padding:0; }
+.salt-main .depth-nav a { color:var(--nav-label); text-decoration:none; pointer-events:auto; }
+.salt-main .depth-nav a:focus-visible { outline:2px solid var(--copper); outline-offset:2px; border-radius:2px; }
+/* 桌面：竖向刻度，标签在左、右对齐、常显 */
+.salt-main .depth-nav[data-mode="rail"] { right:var(--nav-right); top:50%; height:var(--nav-h); margin-top:calc(var(--nav-h) / -2); }
+.salt-main .depth-nav[data-mode="rail"] .depth-nav-toggle { display:none; }
+.salt-main .depth-rail { position:absolute; right:0; top:-14px; width:var(--nav-rail); height:calc(var(--nav-h) + 28px); overflow:visible; pointer-events:none; }
+.salt-main .depth-nav[data-mode="compact"] .depth-rail { display:none; }
+.salt-main .depth-nav[data-mode="rail"] .depth-nav-list a { position:absolute; right:0; height:44px; display:flex; align-items:center; justify-content:flex-end;
+  padding-right:calc(var(--nav-rail) + var(--nav-gap)); white-space:nowrap; transition:color .25s ease; }
+.salt-main .depth-nav a[aria-current="true"] { color:var(--nav-active); font-weight:400; }
+.salt-main .depth-nav a:is(:hover, :focus-visible) { color:var(--nav-hover); }
+.salt-main .depth-rail .rail-line { stroke:var(--nav-line); stroke-width:1; }
+.salt-main .depth-rail .depth-ticks line { stroke:var(--nav-tick); stroke-width:1; }
+.salt-main .depth-rail .depth-node { fill:rgba(240,246,246,.5); stroke:rgba(240,246,246,.8); stroke-width:1; transition:stroke .25s ease, fill .25s ease; }
+.salt-main .depth-rail .depth-node.is-active { fill:#fff; stroke:#fff; }
+.salt-main .depth-rail .depth-node.is-hover { stroke:var(--nav-hover); fill:var(--nav-hover); }
+/* 盐晶：银青主体，左面略亮，外侧极淡柔光 */
+.salt-main .depth-crystal .c-glow { fill:rgba(190,228,238,.16); filter:blur(2.5px); }
+.salt-main .depth-crystal .c-left { fill:#d3e7ec; }
+.salt-main .depth-crystal .c-right { fill:#9fc0cb; }
+.salt-main .depth-crystal .c-low { fill:#6f97a6; }
+.salt-main .depth-crystal polygon:not(.c-glow) { stroke:rgba(225,240,244,.5); stroke-width:.5; stroke-linejoin:round; }
+.salt-main .depth-dots circle { fill:#e7f1f3; }
+/* 平板 / 手机（或桌面右侧留白不足）：小型 Sections 按钮 + 文字列表 */
+.salt-main .depth-nav[data-mode="compact"] { right:max(16px, env(safe-area-inset-right)); bottom:max(16px, calc(env(safe-area-inset-bottom) + 12px)); display:flex; flex-direction:column-reverse; align-items:flex-end; gap:8px; }
+.salt-main .depth-nav-toggle { pointer-events:auto; min-height:40px; padding:9px 16px; border:1px solid rgba(150,184,198,.4); border-radius:20px; background:rgba(4,14,21,.86); color:var(--paper);
+  font:400 13px/1 var(--font-sans); letter-spacing:.04em; -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); }
+.salt-main .depth-nav-toggle:focus-visible { outline:2px solid var(--copper); outline-offset:3px; }
+.salt-main .depth-nav[data-mode="compact"] .depth-nav-list { min-width:180px; padding:8px 0; border:1px solid rgba(150,184,198,.3); border-radius:10px; background:rgba(4,14,21,.94); -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px); }
+.salt-main .depth-nav[data-mode="compact"] .depth-nav-list[hidden] { display:none; }
+.salt-main .depth-nav[data-mode="compact"] .depth-nav-list a { display:flex; align-items:center; gap:10px; min-height:44px; padding:0 18px; font-size:14px; }
+.salt-main .depth-nav[data-mode="compact"] .depth-nav-list a::before { content:''; width:6px; height:6px; border:1px solid currentColor; border-radius:50%; opacity:.7; }
+.salt-main .depth-nav[data-mode="compact"] .depth-nav-list a[aria-current="true"]::before { background:currentColor; opacity:1; }
+@media print { .salt-main .depth-nav { display:none; } }
