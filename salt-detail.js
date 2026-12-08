@@ -136,9 +136,8 @@
   }
   const grants = document.getElementById('grants');
   if (grants && funding.grants.length) {
-    // Extract date, sponsor/program, title, and amount from each grant
-    // Show first 12 grants to include major awards (NSF AI Institute $2.5M, IMLS Early Career $399K)
-    const items = funding.grants.slice(0, 12).map(html => {
+    // Extract date, sponsor/program, title from first 3 grants (no amounts on homepage)
+    const items = funding.grants.slice(0, 3).map(html => {
       const holder = document.createElement('div'); holder.innerHTML = html;
       const text = holder.textContent.trim();
       
@@ -202,7 +201,7 @@
       // Format: "date SPONSOR: title" (no amount on homepage overview)
       return `<li><span class="overview-date">${esc(date)}</span> <strong>${esc(sponsor || 'Grant')}</strong>${title ? `: ${esc(title)}` : ''}</li>`;
     }).join('');
-    const more = funding.grants.length - 12;
+    const more = funding.grants.length - 3;
     grants.insertAdjacentHTML('beforeend', `<ul class="overview-list">${items}</ul>${more > 0 ? `<p class="muted">+ ${more} more award records</p>` : ''}`);
   }
   const sponsors = document.getElementById('sponsors');
