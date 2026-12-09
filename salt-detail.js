@@ -145,6 +145,34 @@
       // Extract date
       const date = text.match(/^\([^)]*\)/)?.[0] || '';
       
+      // For featured entries, render the HTML after the date as-is to preserve links
+      if (funding.featured && funding.featured.includes(html)) {
+        // Extract everything after the date from the original HTML
+        const dateMatch = html.match(/^\([^)]*\)/);
+        const afterDateHtml = dateMatch ? html.substring(dateMatch[0].length).trim() : html;
+        
+        // Sanitize: allow only <a> tags with href and class attributes
+        const tempDiv = document.createElement('div');
+        tempDiv.innerHTML = afterDateHtml;
+        
+        // Process links: keep href and class, remove other attributes
+        const links = tempDiv.querySelectorAll('a');
+        links.forEach(link => {
+          const href = link.getAttribute('href');
+          const cls = link.getAttribute('class');
+          const text = link.textContent;
+          link.outerHTML = `<a href="${esc(href || '')}" class="${esc(cls || 'text_href')}">${esc(text)}</a>`;
+        });
+        
+        // Get sanitized HTML and style links as bold like sponsor names
+        const sanitizedHtml = tempDiv.innerHTML
+          .replace(/<a /g, '<a style="font-weight:600" ') // Make links bold like sponsors
+          .replace(/&lt;/g, '<').replace(/&gt;/g, '>'); // Unescape for rendering
+        
+        return `<li><span class="overview-date">${esc(date)}</span> ${sanitizedHtml}</li>`;
+      }
+      
+      // For non-featured entries, use the existing parser
       // Extract first amount only - must end with digit, not comma
       const amountMatch = text.match(/\$\d{1,3}(?:,\d{3})*(?:\s*\([^)]*\))?/);
       const amount = amountMatch ? amountMatch[0] : '';
