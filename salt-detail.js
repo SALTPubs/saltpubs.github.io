@@ -136,12 +136,99 @@
   }
   const grants = document.getElementById('grants');
   if (grants && funding.grants.length) {
-    // 概览只取记录开头的日期与第一个链接（项目名称），完整描述在详情中。
-    const items = funding.grants.slice(0, 3).map(html => {
+    // Use featured grants for homepage overview (hand-picked, not auto-generated)
+    const featuredGrants = funding.featured || funding.grants.slice(0, 3);
+    const items = featuredGrants.map(html => {
       const holder = document.createElement('div'); holder.innerHTML = html;
-      const date = holder.textContent.trim().match(/^\([^)]*\)/)?.[0] || '';
-      const link = holder.querySelector('a');
-      return `<li><span class="overview-date">${esc(date)}</span> ${link ? link.outerHTML : ''}</li>`;
+      const text = holder.textContent.trim();
+      
+      // Extract date
+      const date = text.match(/^\([^)]*\)/)?.[0] || '';
+      
+      // For featured entries, render the HTML after the date as-is to preserve links
+      if (funding.featured && funding.featured.includes(html)) {
+        // Extract everything after the date from the original HTML
+        const dateMatch = html.match(/^\([^)]*\)/);
+        const afterDateHtml = dateMatch ? html.substring(dateMatch[0].length).trim() : html;
+        
+        // Sanitize: allow only <a> tags with href and class attributes
+        const tempDiv = document.createElement('div');
+        tempDiv.innerHTML = afterDateHtml;
+        
+        // Process links: keep href and class, remove other attributes
+        const links = tempDiv.querySelectorAll('a');
+        links.forEach(link => {
+          const href = link.getAttribute('href');
+          const cls = link.getAttribute('class');
+          const text = link.textContent;
+          link.outerHTML = `<a href="${esc(href || '')}" class="${esc(cls || 'text_href')}">${esc(text)}</a>`;
+        });
+        
+        // Get sanitized HTML and style links as bold like sponsor names
+        const sanitizedHtml = tempDiv.innerHTML
+          .replace(/<a /g, '<a style="font-weight:600" ') // Make links bold like sponsors
+          .replace(/&lt;/g, '<').replace(/&gt;/g, '>'); // Unescape for rendering
+        
+        return `<li><span class="overview-date">${esc(date)}</span> ${sanitizedHtml}</li>`;
+      }
+      
+      // For non-featured entries, use the existing parser
+      // Extract first amount only - must end with digit, not comma
+      const amountMatch = text.match(/\$\d{1,3}(?:,\d{3})*(?:\s*\([^)]*\))?/);
+      const amount = amountMatch ? amountMatch[0] : '';
+      
+      // Get text between date and amount, stopping before ", $amount" or ", PI"
+      const afterDate = text.substring(date.length).trim();
+      let beforeAmount = afterDate;
+      if (amount) {
+        const amountIdx = afterDate.indexOf(amount);
+        if (amountIdx > 0) {
+          // Take text up to amount, strip trailing comma/comma-space
+          beforeAmount = afterDate.substring(0, amountIdx).replace(/,\s*$/, '').trim();
+        }
+      } else {
+        // No amount found, stop at ", PI" if present
+        const piIdx = afterDate.indexOf(', PI');
+        if (piIdx > 0) {
+          beforeAmount = afterDate.substring(0, piIdx).trim();
+        }
+      }
+      
+      const firstLink = holder.querySelector('a');
+      let sponsor = '';
+      let title = '';
+      
+      if (firstLink && (afterDate.startsWith('<') || html.trim().substring(date.length).trim().startsWith('<'))) {
+        // Old format: starts with linked program name (e.g. <a>NSF AI Institute...</a>, $amount, PI, ...)
+        sponsor = firstLink.textContent.trim();
+        // Check if there's a colon IMMEDIATELY after the link (before amount)
+        const afterLinkHtml = html.substring(html.indexOf('</a>') + 4).trim();
+        const colonBeforeAmount = afterLinkHtml.startsWith(':');
+        
+        if (colonBeforeAmount) {
+          // There's a title after the colon
+          const afterLinkText = beforeAmount.substring(beforeAmount.indexOf(sponsor) + sponsor.length).trim();
+          if (afterLinkText.startsWith(':')) {
+            title = afterLinkText.substring(1).trim();
+          }
+        }
+        // If no immediate colon, the linked text is the full title - leave title empty to avoid duplication
+      } else {
+        // New format: plain text, possibly with links later (e.g. "Program: Title, $amount, PI, Name")
+        const colonIdx = beforeAmount.indexOf(':');
+        if (colonIdx >= 0) {
+          sponsor = beforeAmount.substring(0, colonIdx).trim();
+          title = beforeAmount.substring(colonIdx + 1).trim();
+        } else {
+          title = beforeAmount.trim();
+        }
+      }
+      
+      // Truncate title if too long
+      if (title.length > 100) title = title.substring(0, 97) + '...';
+      
+      // Format: "date SPONSOR: title" (no amount on homepage overview)
+      return `<li><span class="overview-date">${esc(date)}</span> <strong>${esc(sponsor || 'Grant')}</strong>${title ? `: ${esc(title)}` : ''}</li>`;
     }).join('');
     const more = funding.grants.length - 3;
     grants.insertAdjacentHTML('beforeend', `<ul class="overview-list">${items}</ul>${more > 0 ? `<p class="muted">+ ${more} more award records</p>` : ''}`);
