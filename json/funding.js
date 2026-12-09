@@ -1,5 +1,10 @@
 /* 由现有页面原文整理的首页详情数据；文字与链接保持原样,修改内容时直接编辑本文件。 */
 fundingData = {
+  "featured": [
+    "(01/2023-12/2027) <a class=\"text_href\" href=\"https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2229873\">NSF AI Institute for Transforming Education for Children with Speech and Language Processing Challenges</a>",
+    "(2026) Responsible AI Amazon Research Award: Multimodal AI Safety for Kids",
+    "(2026) NAIRR Pilot: Advancing Speech-Language Pathology Training with Multimodal Large Language Models"
+  ],
   "grants": [
     "(02/2026-12/2026) NAIRR Pilot: Advancing Speech-Language Pathology Training with Multimodal Large Language Models, $10,000, PI, <a class=\"text_href\" href=\"https://yunhuang.web.illinois.edu/\">Yun Huang</a>.",
     "(2026) Responsible AI Amazon Research Award: Multimodal AI Safety for Kids, $50,000 (compute credits), PI, <a class=\"text_href\" href=\"https://yangwang.ischool.illinois.edu/\">Yang Wang</a>.",

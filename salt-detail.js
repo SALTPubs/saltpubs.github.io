@@ -136,8 +136,9 @@
   }
   const grants = document.getElementById('grants');
   if (grants && funding.grants.length) {
-    // Extract date, sponsor/program, title from first 3 grants (no amounts on homepage)
-    const items = funding.grants.slice(0, 3).map(html => {
+    // Use featured grants for homepage overview (hand-picked, not auto-generated)
+    const featuredGrants = funding.featured || funding.grants.slice(0, 3);
+    const items = featuredGrants.map(html => {
       const holder = document.createElement('div'); holder.innerHTML = html;
       const text = holder.textContent.trim();
       
