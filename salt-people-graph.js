@@ -17,7 +17,7 @@
   const pathCanvas = document.createElement('canvas'); pathCanvas.className = 'people-current'; pathCanvas.setAttribute('aria-hidden','true'); graph.append(pathCanvas);
   members.forEach((m,i) => {
     const node = document.createElement('article'); node.className = 'person-node'; node.dataset.director = String(i<2); node.setAttribute('role','listitem');
-    node.style.setProperty('--float-delay', `${(-i * 1.7) % 9}s`); node.style.setProperty('--float-dur', `${7 + (i * 1.3) % 3}s`);
+    node.style.setProperty('--float-delay', i < 2 ? '0s' : `${(-i * 1.7) % 9}s`); node.style.setProperty('--float-dur', i < 2 ? '8s' : `${7 + (i * 1.3) % 3}s`);
     const photo = m.photo ? `<img src="${esc(m.photo)}" alt="" width="100" height="100" style="object-position:${esc(m.photoPosition || '50% 50%')}" loading="lazy">` : `<span class="person-missing" aria-hidden="true">${esc(m.name.split(' ').map(s=>s[0]).join(''))}</span>`;
     const links = m.website ? [{label:'Website',url:m.website}] : (m.links || []);
     node.innerHTML = `<button class="person-trigger" aria-expanded="false" aria-controls="person-panel-${i}"><span class="person-photo">${photo}</span><span class="person-name">${esc(m.name)}</span></button><section class="person-panel" id="person-panel-${i}" aria-label="${esc(m.name)} details" hidden><button class="person-close" aria-label="Back from ${esc(m.name)} details"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><h3>${esc(m.name)}</h3><p class="person-role">${esc(m.role)}</p>${m.bio ? `<p>${esc(m.bio)}</p>` : ''}${m.keywords?.length ? `<p class="person-keywords">${m.keywords.map(esc).join(' · ')}</p>` : ''}${links.length ? `<div class="person-links">${links.map(l=>`<a href="${esc(l.url)}">${esc(l.label)} ↗</a>`).join('')}</div>` : ''}</section>`;
@@ -114,7 +114,7 @@
   const ROWS = { directors:{ y:84, xs:[.39, .61] }, students:[{ y:300, n:3 }, { y:492 }], jitter:[22, 16] };
   function floatPoint(i) {
     const jx = (hash(i + 3.1) - .5) * 2 * ROWS.jitter[0], jy = (hash(i + 7.7) - .5) * 2 * ROWS.jitter[1];
-    if (i < 2) return { x: ROWS.directors.xs[i] * w, y: ROWS.directors.y + (i ? 10 : -4) };
+    if (i < 2) return { x: ROWS.directors.xs[i] * w, y: ROWS.directors.y };
     const s = i - 2, total = members.length - 2, first = Math.min(ROWS.students[0].n, total);
     const row = s < first ? 0 : 1, k = row ? s - first : s, n = row ? total - first : first;
     const span = row ? .76 : .56, x = .5 - span / 2 + span * (n > 1 ? k / (n - 1) : .5);
