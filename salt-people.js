@@ -31,7 +31,7 @@ window.SALTPeople = (() => {
     };
     add(ids.directors, 'Lab Directors', `<div class="director-grid">${people.directors.map(d => directorCard(d, true)).join('')}</div>`);
     if (students.length) add(ids.current, 'Current PhD Students', `<div class="member-grid member-grid-full">${students.map(m => studentCard(m, true)).join('')}</div>`);
-    if (people.alumni.length) add(ids.alumni, 'Alumni', `<ul class="detail-list detail-alumni">${people.alumni.map(a => `<li>${a}</li>`).join('')}</ul>`);
+    if (people.alumni.length) add(ids.alumni, 'Alumni', `<p class="muted">Doctoral graduates first, then other alumni; each group listed alphabetically by last name.</p><ul class="detail-list detail-alumni">${people.alumni.map(a => `<li>${a}</li>`).join('')}</ul>`);
     const jumps = groups.length > 1 ? `<nav class="detail-jumps" aria-label="On this page">${groups.map(([id, label]) => `<a href="#${id}">${label}</a>`).join('')}</nav>` : '';
     return jumps + parts.join('');
   }
