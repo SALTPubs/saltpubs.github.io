@@ -182,6 +182,7 @@ peopleData = {
     "<a href=\"https://simulation.ucf.edu/person/yao-li/\">Dr. Yao Li</a> (master student, now associate professor of cybersecurity and privacy at University of Central Florida)",
     "<a href=\"https://scholar.google.com/citations?user=iLkUzc4AAAAJ&hl=en\">Dr. Yiren Liu</a> (now AI research engineer at Zoom; <a href=\"https://www.linkedin.com/in/yiren-liu-478730190/\">LinkedIn</a>)",
     "<a href=\"https://tanusreesharma.github.io/\">Dr. Tanusree Sharma</a> (PhD advisee, now assistant professor of information science and technology at Penn State University, winner of the John Karat Award)",
+    "Dr. Dennis Wang (Master's thesis advisee, now Assistant Professor in Computer Science at National Yang Ming Chiao Tung University, Hsinchu, Taiwan)",
     "<a href=\"http://yaxingyao.com/\">Dr. Yaxing Yao</a> (PhD advisee, now assistant professor of computer science at Johns Hopkins University)",
     "<a href=\"https://chihsienyen.github.io/\">Dr. Chi-Hsien (Eric) Yen</a> (Research Scientist at Meta)",
     "<a href=\"https://ischool.illinois.edu/people/yaman-yu\">Dr. Yaman Yu</a> (PhD advisee, now assistant professor at University of Washington iSchool, Google PhD Fellowship awardee)",
@@ -257,7 +258,6 @@ peopleData = {
     "<a href=\"https://www.linkedin.com/in/jason-situ-5a33bb137/\">Jason Jun Situ</a> (CS)",
     "Zihan Liu (iSchool)",
     "Shufan Ming (Engineering)",
-    "Dennis Wang (CS)",
     "<a href=\"https://www.linkedin.com/in/luke-emano\">Luke Emano</a> (iSchool)",
     "Xinyue Li (CS)"
   ]
