@@ -297,7 +297,7 @@ html.detail-open { overflow:hidden; }
 .salt-main.site-home .people-directors { margin-top:var(--space-5); }
 .salt-main.site-home .people-students { margin-top:var(--people-gap); }
 /* 导师：头像在上，身份、姓名、简介、网站链接居中；两列等宽，网站链接在底部对齐 */
-.salt-main.site-home .people-directors .director-grid { grid-template-columns:repeat(2,minmax(0,340px)); justify-content:center; column-gap:clamp(40px,7vw,104px); row-gap:48px; max-width:none; }
+.salt-main.site-home .people-directors .director-grid { display:grid; grid-template-columns:repeat(2,minmax(0,340px)); justify-content:center; align-items:start; column-gap:clamp(40px,7vw,104px); row-gap:48px; max-width:none; }
 .salt-main.site-home .people-directors .director { display:flex; flex-direction:column; align-items:center; gap:0; text-align:center; }
 .salt-main.site-home .people-directors .director > a { display:block; margin-bottom:18px; }
 .salt-main.site-home .people-directors .director-photo { width:var(--director-photo); height:var(--director-photo); margin:0; }
